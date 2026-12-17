@@ -25,3 +25,6 @@ dev-dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Uploaded files (bronze layer)
+backend/storage/

@@ -5,11 +5,13 @@ _Every number verified. Every insight explained._
 
 Vyapnexa AI (say "vyaap-NEX-uh") turns messy sales and inventory spreadsheets from small businesses into validated data, dashboards and AI answers. SQL and tested Python calculate every number. The AI only explains them.
 
-![Status](https://img.shields.io/badge/phase-1%20foundation-0f3d3e) ![License](https://img.shields.io/badge/license-MIT-blue)
+![Status](https://img.shields.io/badge/phase-2%20data%20pipeline-0f3d3e) ![License](https://img.shields.io/badge/license-MIT-blue)
 
-| Laptop | Phone |
+![Data quality report on a laptop](docs/screenshots/data-quality.png)
+
+| Dashboard (phone) | Data quality (phone) |
 | --- | --- |
-| ![Laptop](docs/screenshots/desktop.png) | ![Phone](docs/screenshots/mobile.png) |
+| ![Dashboard on a phone](docs/screenshots/mobile.png) | ![Data quality on a phone](docs/screenshots/data-quality-mobile.png) |
 
 ## Architecture
 
@@ -17,7 +19,7 @@ Vyapnexa AI (say "vyaap-NEX-uh") turns messy sales and inventory spreadsheets fr
 React PWA (laptop · Android · iPhone)
         │  REST /api/v1
 FastAPI backend  ── auth, organization scoping
-   ├── Data pipeline   bronze → silver → gold, Pandera validation   (Phase 2)
+   ├── Data pipeline   bronze → silver → gold, Pandera validation   (done)
    ├── Metric tools    tested KPI functions                        (Phase 3)
    └── AI agent        LangGraph, calls metric tools only          (Phase 4)
         │                         │
@@ -26,12 +28,29 @@ FastAPI backend  ── auth, organization scoping
 
 The full blueprint is in [`docs/`](docs/).
 
+## The data pipeline
+
+Upload a CSV or Excel file and every row is accounted for:
+
+```
+3,082 rows in  →  60 duplicates removed  →  44 rejected  →  2,978 clean rows   (score 96.6)
+```
+
+1. **Bronze:** the original file is stored untouched, with its SHA-256 checksum. Uploading the same file twice is refused, so numbers are never double counted.
+2. **Silver:** column names are standardized (`Invoice No`, `Bill No` and `order_id` all work), dates are read day-first as in India, and `₹540` or `1,299` become numbers.
+3. **Validation:** rules are declared as a [Pandera](https://pandera.readthedocs.io) schema. Each bad row gets one plain-language reason, such as invalid date, zero quantity or missing product.
+4. **Gold:** only clean rows reach `sales_transactions`, each with the line number it came from in the original file.
+
+The **quality score** is the share of received rows that came out clean: `100 × clean rows ÷ rows received`.
+
+**Tested against ground truth.** `backend/scripts/generate_sample_data.py` builds a demo shop with a known number of injected errors. The tests check that the pipeline finds exactly those, no more and no fewer.
+
 ## Tech stack (all free)
 
 | Layer | Tools |
 | --- | --- |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS, PWA, TanStack Query |
-| Backend | FastAPI, SQLAlchemy 2, Alembic, Pydantic |
+| Backend | FastAPI, SQLAlchemy 2, Alembic, Pydantic, pandas, Pandera |
 | Database | PostgreSQL 16 |
 | Quality | Pytest, Vitest, Ruff, mypy, oxlint, GitHub Actions |
 
@@ -93,11 +112,17 @@ GitHub Actions runs all of these on every push and pull request.
 ## Roadmap
 
 - [x] **Phase 1, foundation:** PWA shell, FastAPI, PostgreSQL, health check, CI
-- [ ] **Phase 2, data engineering:** CSV/Excel upload, bronze/silver/gold layers, data quality score
+- [x] **Phase 2, data engineering:** CSV/Excel upload, bronze/silver/gold layers, data quality score
 - [ ] **Phase 3, business intelligence:** KPIs, trends, dashboards
 - [ ] **Phase 4, AI assistant:** metric tools, "Show your work", pluggable LLM
 - [ ] **Phase 5, evaluation:** 50-question accuracy suite in CI
 - [ ] **Phase 6, deployment:** live demo with sample data
+
+## Known limitations
+
+- **No login yet.** Everyone shares one demo workspace. Every query already filters by `organization_id`, so adding users later only changes how the workspace is chosen.
+- **Overlapping files add up.** Two different files that contain the same sales (say, two exports with overlapping dates) are both loaded. Handling overlap comes with the dashboards in Phase 3.
+- **Uploaded files live on local disk.** That is fine locally and in Docker (a volume is mounted), but free hosts wipe disk on restart.
 
 ## License
 

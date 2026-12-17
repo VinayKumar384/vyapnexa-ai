@@ -18,6 +18,11 @@ class Settings(BaseSettings):
     # Comma-separated list of allowed frontend origins.
     cors_origins: str = "http://localhost:5173"
 
+    # Bronze layer: original uploaded files are kept here, untouched.
+    bronze_dir: str = "storage/bronze"
+    max_upload_mb: int = 5
+    max_rows: int = 50_000
+
     # Pluggable LLM provider (used from Phase 4 onwards).
     llm_provider: Literal["none", "ollama", "gemini", "groq"] = "none"
 

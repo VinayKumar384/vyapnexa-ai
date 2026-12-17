@@ -1,0 +1,14 @@
+{
+  "rows_in": 3082,
+  "duplicates_removed": 60,
+  "rows_rejected": 44,
+  "rows_clean": 2978,
+  "rejected_by_reason": {
+    "invalid_date": 15,
+    "future_date": 5,
+    "quantity_not_positive": 10,
+    "missing_product": 8,
+    "invalid_unit_price": 6
+  },
+  "rupee_prefixed_prices_cleaned": 20
+}

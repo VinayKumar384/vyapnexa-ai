@@ -1,0 +1,3083 @@
+Invoice No,Date,Item,Category,Qty,Rate
+INV-00001,01/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00002,01/01/2026,Ghee 500ml,Grocery,1,340
+INV-00002,01/01/2026,Sugar 1kg,Grocery,6,46
+INV-00002,01/01/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00003,01/01/2026,Onion 1kg,Vegetables,4,35
+INV-00004,01/01/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00005,01/01/2026,Ghee 500ml,Grocery,5,340
+INV-00005,01/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00006,01/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00006,01/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00007,01/01/2026,Ghee 500ml,Grocery,1,340
+INV-00007,01/01/2026,Coffee 100g,Beverages,2,215
+INV-00007,01/01/2026,Onion 1kg,Vegetables,6,35
+INV-00007,01/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00008,01/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00008,01/01/2026,Sugar 1kg,Grocery,1,46
+INV-00008,01/01/2026,Mustard Oil 1L,Grocery,1,160
+INV-00009,01/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00009,01/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00009,01/01/2026,Potato 1kg,Vegetables,4,30
+INV-00009,01/01/2026,Haldi Powder 200g,Spices,5,60
+INV-00010,01/01/2026,Britannia Bread,Bakery,1,45
+INV-00011,01/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00011,01/01/2026,Potato 1kg,Vegetables,2,30
+INV-00011,01/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00012,01/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00013,01/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00013,01/01/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00014,01/01/2026,Britannia Bread,Bakery,3,45
+INV-00015,02/01/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00015,02/01/2026,Parle-G 10-pack,Snacks,3,free
+INV-00015,02/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00016,02/01/2026,Potato 1kg,Vegetables,6,30
+INV-00017,02/01/2026,Eggs Dozen,Dairy,2,84
+INV-00017,02/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00018,02/01/2026,Britannia Bread,Bakery,5,45
+INV-00018,02/01/2026,Haldi Powder 200g,Spices,2,60
+INV-00018,02/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00018,02/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00019,02/01/2026,Ghee 500ml,Grocery,1,340
+INV-00020,02/01/2026,Britannia Bread,Bakery,2,45
+INV-00020,02/01/2026,Haldi Powder 200g,Spices,5,60
+INV-00020,02/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00021,02/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00021,02/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00021,02/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00021,02/01/2026,Amul Milk 1L,Dairy,4,68
+INV-00022,02/01/2026,Haldi Powder 200g,Spices,2,60
+INV-00022,31/02/2026,Sugar 1kg,Grocery,6,46
+INV-00023,02/01/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00023,02/01/2026,Onion 1kg,Vegetables,4,35
+INV-00023,02/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00024,02/01/2026,Sugar 1kg,Grocery,4,46
+INV-00024,02/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00025,02/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00026,02/01/2026,Surf Excel 1kg,Household,5,130
+INV-00026,02/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00027,03/01/2026,Potato 1kg,Vegetables,5,30
+INV-00027,03/01/2026,Coffee 100g,Beverages,1,215
+INV-00027,03/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00027,03/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00028,03/01/2026,Surf Excel 1kg,Household,5,130
+INV-00029,03/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00029,03/01/2026,Tomato 1kg,Vegetables,3,40
+INV-00029,03/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00030,13/13/2026,Coffee 100g,Beverages,6,215
+INV-00030,03/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00031,03/01/2026,Amul Butter 500g,Dairy,5,285
+INV-00031,03/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00031,03/01/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00032,03/01/2026,Tomato 1kg,Vegetables,2,40
+INV-00032,03/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00032,03/01/2026,Potato 1kg,Vegetables,3,30
+INV-00033,03/01/2026,Eggs Dozen,Dairy,5,84
+INV-00033,03/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00034,03/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00034,03/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00034,03/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00035,03/01/2026,Ghee 500ml,Grocery,5,340
+INV-00036,03/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00037,03/01/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00037,03/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00037,03/01/2026,Eggs Dozen,Dairy,4,84
+INV-00037,03/01/2026,Sugar 1kg,Grocery,5,46
+INV-00038,03/01/2026,Haldi Powder 200g,Spices,5,60
+INV-00038,03/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00039,03/01/2026,Eggs Dozen,Dairy,6,84
+INV-00039,03/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00040,03/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00040,03/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00041,03/01/2026,Coffee 100g,Beverages,2,215
+INV-00041,03/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00041,03/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00042,03/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00042,03/01/2026,Onion 1kg,Vegetables,5,35
+INV-00042,03/01/2026,Eggs Dozen,Dairy,2,84
+INV-00043,04/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00044,04/01/2026,Ghee 500ml,Grocery,1,340
+INV-00045,04/01/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00046,04/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00046,04/01/2026,Surf Excel 1kg,Household,2,130
+INV-00047,04/01/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00047,04/01/2026,Onion 1kg,Vegetables,4,35
+INV-00048,04/01/2026,Amul Milk 1L,Dairy,2,68
+INV-00048,04/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00049,04/01/2026,Surf Excel 1kg,Household,4,130
+INV-00050,04/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00050,04/01/2026,Coffee 100g,Beverages,6,215
+INV-00050,04/01/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00051,04/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00052,04/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00052,04/01/2026,Ghee 500ml,Grocery,5,340
+INV-00052,04/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00053,04/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00053,04/01/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00054,04/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00052,04/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00054,04/01/2026,Coffee 100g,Beverages,1,215
+INV-00055,04/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00056,05/01/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00057,05/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00057,05/01/2026,Amul Milk 1L,Dairy,2,68
+INV-00058,05/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00058,05/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00058,05/01/2026,Britannia Bread,Bakery,4,45
+INV-00058,05/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00059,05/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00059,05/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00059,05/01/2026,Eggs Dozen,Dairy,2,84
+INV-00059,05/01/2026,Surf Excel 1kg,Household,2,130
+INV-00060,05/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00060,05/01/2026,Toor Dal 1kg,Grocery,5,165
+INV-00060,05/01/2026,Onion 1kg,Vegetables,1,35
+INV-00061,05/01/2026,Toor Dal 1kg,Grocery,5,165
+INV-00061,05/01/2026,Onion 1kg,Vegetables,5,35
+INV-00061,05/01/2026,Amul Milk 1L,Dairy,2,68
+INV-00062,05/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00063,05/01/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00063,05/01/2026,Potato 1kg,Vegetables,6,30
+INV-00064,05/01/2026,Britannia Bread,Bakery,5,₹45
+INV-00064,05/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00065,05/01/2026,Potato 1kg,Vegetables,1,30
+INV-00066,05/01/2026,Surf Excel 1kg,Household,3,130
+INV-00066,05/01/2026,Onion 1kg,Vegetables,2,35
+INV-00066,05/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00066,05/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00067,05/01/2026,Ghee 500ml,Grocery,2,340
+INV-00067,05/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00067,05/01/2026,Britannia Bread,Bakery,6,45
+INV-00068,05/01/2026,Coffee 100g,Beverages,1,215
+INV-00068,05/01/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00068,05/01/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00069,05/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00070,05/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00070,05/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00071,06/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00071,06/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00072,06/01/2026,Potato 1kg,Vegetables,1,₹30
+INV-00072,06/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00072,06/01/2026,Amul Butter 500g,Dairy,5,285
+INV-00073,06/01/2026,Surf Excel 1kg,Household,3,130
+INV-00073,06/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00073,06/01/2026,Sugar 1kg,Grocery,1,46
+INV-00074,06/01/2026,Haldi Powder 200g,Spices,5,60
+INV-00074,06/01/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00075,06/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00075,06/01/2026,Surf Excel 1kg,Household,5,130
+INV-00067,05/01/2026,Ghee 500ml,Grocery,2,340
+INV-00075,06/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00076,06/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00076,06/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00076,06/01/2026,Tomato 1kg,Vegetables,1,40
+INV-00077,06/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00078,06/01/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00078,06/01/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00078,06/01/2026,Coffee 100g,Beverages,4,215
+INV-00079,06/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00080,07/01/2026,Eggs Dozen,Dairy,3,84
+INV-00080,07/01/2026,Toor Dal 1kg,Grocery,5,165
+INV-00081,07/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00081,07/01/2026,Sugar 1kg,Grocery,3,46
+INV-00082,07/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00082,07/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00082,07/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00083,07/01/2026,Parle-G 10-pack,Snacks,5,100
+INV-00084,07/01/2026,Potato 1kg,Vegetables,2,30
+INV-00084,07/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00084,07/01/2026,Sugar 1kg,Grocery,4,46
+INV-00084,07/01/2026,Ghee 500ml,Grocery,1,340
+INV-00085,07/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00085,07/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00086,07/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00086,07/01/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00087,07/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00087,07/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00087,07/01/2026,Ghee 500ml,Grocery,3,340
+INV-00087,07/01/2026,Mustard Oil 1L,Grocery,2,160
+INV-00088,07/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00088,07/01/2026,Surf Excel 1kg,Household,4,130
+INV-00089,07/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00089,07/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00089,07/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00090,07/01/2026,Surf Excel 1kg,Household,1,130
+INV-00090,07/01/2026,Eggs Dozen,Dairy,3,84
+INV-00090,07/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00090,07/01/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00091,07/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00091,07/01/2026,Tata Salt 1kg,Grocery,3,28
+INV-00091,07/01/2026,Potato 1kg,Vegetables,6,30
+INV-00092,07/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00092,07/01/2026,Potato 1kg,Vegetables,4,30
+INV-00092,07/01/2026,Amul Butter 500g,Dairy,5,285
+INV-00093,07/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00093,07/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00094,08/01/2026,Parle-G 10-pack,Snacks,1,100
+INV-00094,08/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00095,08/01/2026,Potato 1kg,Vegetables,1,30
+INV-00095,08/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00095,08/01/2026,Surf Excel 1kg,Household,3,130
+INV-00096,08/01/2026,Surf Excel 1kg,Household,4,130
+INV-00096,08/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00096,08/01/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00097,08/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00097,08/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00094,08/01/2026,Parle-G 10-pack,Snacks,1,100
+INV-00098,08/01/2026,Potato 1kg,Vegetables,3,30
+INV-00098,08/01/2026,Onion 1kg,Vegetables,4,35
+INV-00099,08/01/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00100,08/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00100,08/01/2026,Onion 1kg,Vegetables,6,35
+INV-00096,08/01/2026,Surf Excel 1kg,Household,4,130
+INV-00101,08/01/2026,Coffee 100g,Beverages,5,215
+INV-00101,08/01/2026,Surf Excel 1kg,Household,4,130
+INV-00101,08/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00102,08/01/2026,Surf Excel 1kg,Household,3,130
+INV-00102,08/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00103,09/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00103,09/01/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00103,09/01/2026,Ghee 500ml,Grocery,2,340
+INV-00104,09/01/2026,Sugar 1kg,Grocery,1,46
+INV-00104,09/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00105,09/01/2026,Potato 1kg,Vegetables,4,30
+INV-00105,09/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00105,09/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00105,09/01/2026,Coffee 100g,Beverages,2,215
+INV-00106,09/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00106,09/01/2026,Britannia Bread,Bakery,6,45
+INV-00106,09/01/2026,Ghee 500ml,Grocery,1,340
+INV-00106,09/01/2026,Sugar 1kg,Grocery,1,46
+INV-00107,09/01/2026,Ghee 500ml,Grocery,4,340
+INV-00107,09/01/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00107,09/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00107,09/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00108,09/01/2026,Coffee 100g,Beverages,2,215
+INV-00109,09/01/2026,Surf Excel 1kg,Household,3,130
+INV-00109,09/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00109,09/01/2026,Eggs Dozen,Dairy,5,84
+INV-00109,09/01/2026,Potato 1kg,Vegetables,6,30
+INV-00110,09/01/2026,Eggs Dozen,Dairy,4,84
+INV-00110,09/01/2026,Coffee 100g,Beverages,4,215
+INV-00110,09/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00110,09/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00111,09/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00111,09/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00111,09/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00112,09/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00112,09/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00112,09/01/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00112,09/01/2026,Ghee 500ml,Grocery,5,340
+INV-00113,09/01/2026,Sugar 1kg,Grocery,2,46
+INV-00114,09/01/2026,Britannia Bread,Bakery,2,45
+INV-00114,09/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00115,09/01/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00115,09/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00116,09/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00116,09/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00116,09/01/2026,Mustard Oil 1L,Grocery,1,160
+INV-00116,09/01/2026,Britannia Bread,Bakery,5,45
+INV-00117,10/01/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00117,10/01/2026,Parle-G 10-pack,Snacks,4,100
+INV-00117,10/01/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00117,10/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00118,10/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00109,09/01/2026,Eggs Dozen,Dairy,5,84
+INV-00118,10/01/2026,Ghee 500ml,Grocery,4,340
+INV-00119,10/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00119,10/01/2026,Britannia Bread,Bakery,4,45
+INV-00119,10/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00119,10/01/2026,Surf Excel 1kg,Household,2,130
+INV-00120,10/01/2026,Sugar 1kg,Grocery,4,46
+INV-00120,10/01/2026,Potato 1kg,Vegetables,5,30
+INV-00120,10/01/2026,Eggs Dozen,Dairy,5,84
+INV-00120,10/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00121,10/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00122,10/01/2026,Sugar 1kg,Grocery,3,46
+INV-00122,10/01/2026,Coffee 100g,Beverages,4,215
+INV-00122,10/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00122,10/01/2026,Toor Dal 1kg,Grocery,2,165
+INV-00123,10/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00123,31/02/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00123,10/01/2026,Britannia Bread,Bakery,1,45
+INV-00123,10/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00124,10/01/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00125,10/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00126,10/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00127,10/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00128,10/01/2026,Mustard Oil 1L,Grocery,5,160
+INV-00128,10/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00129,10/01/2026,Sugar 1kg,Grocery,6,46
+INV-00129,10/01/2026,Amul Milk 1L,Dairy,1,68
+INV-00130,10/01/2026,Coffee 100g,Beverages,3,215
+INV-00130,10/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00131,10/01/2026,Potato 1kg,Vegetables,6,30
+INV-00131,10/01/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00132,10/01/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00132,10/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00133,11/01/2026,Britannia Bread,Bakery,5,45
+INV-00133,11/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00133,11/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00133,11/01/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00134,11/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00135,11/01/2026,Onion 1kg,Vegetables,1,35
+INV-00136,11/01/2026,Eggs Dozen,Dairy,3,84
+INV-00136,11/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00136,11/01/2026,Surf Excel 1kg,Household,5,130
+INV-00137,11/01/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00137,11/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00137,11/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00138,11/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00138,11/01/2026,Sugar 1kg,Grocery,5,46
+INV-00137,11/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00138,11/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00138,11/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00139,11/01/2026,Coffee 100g,Beverages,3,215
+INV-00139,11/01/2026,Tea Powder 250g,Beverages,3,₹130
+INV-00139,11/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00139,11/01/2026,Onion 1kg,Vegetables,1,35
+INV-00140,11/01/2026,Coffee 100g,Beverages,4,215
+INV-00140,11/01/2026,Ghee 500ml,Grocery,5,340
+INV-00140,11/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00141,11/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00141,11/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00141,11/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00141,11/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00142,11/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00142,11/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00142,11/01/2026,Potato 1kg,Vegetables,5,30
+INV-00142,11/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00143,11/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00143,11/01/2026,Ghee 500ml,Grocery,4,340
+INV-00144,11/01/2026,Eggs Dozen,Dairy,4,84
+INV-00144,11/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00144,11/01/2026,Ghee 500ml,Grocery,6,340
+INV-00144,11/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00145,11/01/2026,Basmati Rice 5kg,Grocery,-1,540
+INV-00145,11/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00145,11/01/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00137,11/01/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00145,11/01/2026,Ghee 500ml,Grocery,3,340
+INV-00146,11/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00146,11/01/2026,Eggs Dozen,Dairy,4,84
+INV-00146,11/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00147,11/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00147,11/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00147,11/01/2026,Coffee 100g,Beverages,3,215
+INV-00148,12/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00149,12/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00149,12/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00149,12/01/2026,Eggs Dozen,Dairy,2,84
+INV-00150,12/01/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00150,12/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00151,12/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00151,12/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00151,12/01/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00151,12/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00152,12/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00152,12/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00152,12/01/2026,Eggs Dozen,Dairy,1,84
+INV-00153,12/01/2026,Eggs Dozen,Dairy,3,84
+INV-00154,12/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00154,12/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00155,12/01/2026,Onion 1kg,Vegetables,3,35
+INV-00156,12/01/2026,Amul Milk 1L,Dairy,1,68
+INV-00156,12/01/2026,Coffee 100g,Beverages,3,215
+INV-00156,12/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00156,12/01/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00157,12/01/2026,Britannia Bread,Bakery,4,45
+INV-00158,13/01/2026,Sugar 1kg,Grocery,2,46
+INV-00159,13/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00159,13/01/2026,Ghee 500ml,Grocery,4,340
+INV-00159,13/01/2026,Tata Salt 1kg,Grocery,5,28
+INV-00160,13/01/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00160,13/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00161,13/01/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00161,13/01/2026,Onion 1kg,Vegetables,5,35
+INV-00161,13/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00161,13/01/2026,Potato 1kg,Vegetables,1,30
+INV-00162,13/01/2026,Tomato 1kg,Vegetables,3,40
+INV-00162,13/01/2026,Mustard Oil 1L,Grocery,6,160
+INV-00163,13/01/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00164,13/01/2026,Eggs Dozen,Dairy,2,84
+INV-00164,13/01/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00165,13/01/2026,Coffee 100g,Beverages,3,215
+INV-00165,13/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00165,13/01/2026,Potato 1kg,Vegetables,2,30
+INV-00165,13/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00166,13/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00166,13/01/2026,Coffee 100g,Beverages,2,215
+INV-00166,13/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00167,14/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00167,14/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00168,14/01/2026,Haldi Powder 200g,Spices,1,60
+INV-00168,14/01/2026,Sugar 1kg,Grocery,1,46
+INV-00169,14/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00169,14/01/2026,Potato 1kg,Vegetables,5,30
+INV-00170,14/01/2026,Coffee 100g,Beverages,3,215
+INV-00170,14/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00170,14/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00171,14/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00171,14/01/2026,Eggs Dozen,Dairy,1,84
+INV-00171,14/01/2026,Amul Milk 1L,Dairy,5,68
+INV-00172,14/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00173,14/01/2026,Potato 1kg,Vegetables,1,30
+INV-00173,14/01/2026,Haldi Powder 200g,Spices,2,60
+INV-00173,14/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00174,14/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00175,14/01/2026,Onion 1kg,Vegetables,2,35
+INV-00175,14/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00175,14/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00176,14/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00176,14/01/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00176,14/01/2026,Onion 1kg,Vegetables,1,35
+INV-00176,14/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00177,14/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00177,14/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00177,14/01/2026,Surf Excel 1kg,Household,3,130
+INV-00178,14/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00178,14/01/2026,Amul Milk 1L,Dairy,5,68
+INV-00178,14/01/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00178,14/01/2026,Surf Excel 1kg,Household,4,130
+INV-00179,14/01/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00180,14/01/2026,Tata Salt 1kg,Grocery,5,28
+INV-00180,14/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00180,14/01/2026,Britannia Bread,Bakery,6,45
+INV-00181,14/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00181,14/01/2026,Toor Dal 1kg,Grocery,5,165
+INV-00181,14/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00181,14/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00182,15/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00183,15/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00183,15/01/2026,Coffee 100g,Beverages,4,215
+INV-00184,15/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00185,15/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00185,15/01/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00186,15/01/2026,Eggs Dozen,Dairy,4,84
+INV-00187,15/01/2026,Ghee 500ml,Grocery,1,340
+INV-00188,15/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00188,15/01/2026,Tomato 1kg,Vegetables,3,40
+INV-00188,15/01/2026,Sugar 1kg,Grocery,5,46
+INV-00188,15/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00189,15/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00189,15/01/2026,Amul Milk 1L,Dairy,5,68
+INV-00189,15/01/2026,Ghee 500ml,Grocery,2,340
+INV-00190,15/01/2026,Mustard Oil 1L,Grocery,2,160
+INV-00190,15/01/2026,Potato 1kg,Vegetables,1,30
+INV-00190,15/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00190,15/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00191,15/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00191,15/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00191,15/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00192,15/01/2026,Sugar 1kg,Grocery,3,46
+INV-00192,15/01/2026,Coffee 100g,Beverages,3,215
+INV-00192,15/01/2026,Eggs Dozen,Dairy,5,84
+INV-00192,15/01/2026,Amul Milk 1L,Dairy,5,₹68
+INV-00193,15/01/2026,Coffee 100g,Beverages,2,215
+INV-00193,15/01/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00193,15/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00193,15/01/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00194,16/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00194,16/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00194,16/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00194,16/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00195,16/01/2026,Amul Milk 1L,Dairy,2,68
+INV-00195,16/01/2026,Toor Dal 1kg,Grocery,5,165
+INV-00196,16/01/2026,Tata Salt 1kg,Grocery,4,28
+INV-00196,16/01/2026,Coffee 100g,Beverages,1,215
+INV-00196,16/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00197,16/01/2026,Tea Powder 250g,Beverages,2,130
+INV-00197,16/01/2026,Tomato 1kg,Vegetables,1,40
+INV-00198,16/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00198,16/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00198,16/01/2026,Potato 1kg,Vegetables,1,30
+INV-00198,16/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00199,16/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00199,16/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00199,16/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00199,16/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00200,16/01/2026,Ghee 500ml,Grocery,6,340
+INV-00201,16/01/2026,Ghee 500ml,Grocery,4,340
+INV-00201,16/01/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00201,16/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00202,16/01/2026,Coffee 100g,Beverages,2,215
+INV-00203,16/01/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00203,16/01/2026,Toor Dal 1kg,Grocery,3,165
+INV-00203,16/01/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00204,16/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00204,16/01/2026,Sugar 1kg,Grocery,4,46
+INV-00204,16/01/2026,Ghee 500ml,Grocery,5,340
+INV-00205,16/01/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00205,16/01/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00206,16/01/2026,Amul Milk 1L,Dairy,2,68
+INV-00206,16/01/2026,Onion 1kg,Vegetables,2,35
+INV-00207,16/01/2026,Tomato 1kg,Vegetables,1,40
+INV-00207,16/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00207,16/01/2026,Coffee 100g,Beverages,3,215
+INV-00207,16/01/2026,Surf Excel 1kg,Household,6,130
+INV-00208,16/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00208,16/01/2026,Coffee 100g,Beverages,5,215
+INV-00209,17/01/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00209,17/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00209,17/01/2026,Coffee 100g,Beverages,4,215
+INV-00209,17/01/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00210,17/01/2026,Britannia Bread,Bakery,3,45
+INV-00210,17/01/2026,Onion 1kg,Vegetables,5,35
+INV-00211,yesterday,Lifebuoy Soap 4-pack,Household,6,120
+INV-00211,17/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00211,17/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00212,17/01/2026,Onion 1kg,Vegetables,6,35
+INV-00213,17/01/2026,Potato 1kg,Vegetables,6,30
+INV-00214,17/01/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00214,17/01/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00214,17/01/2026,Ghee 500ml,Grocery,6,340
+INV-00214,17/01/2026,Potato 1kg,Vegetables,2,30
+INV-00215,17/01/2026,Surf Excel 1kg,Household,6,130
+INV-00215,17/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00215,17/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00216,17/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00217,17/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00218,17/01/2026,Onion 1kg,Vegetables,3,35
+INV-00219,17/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00219,17/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00220,17/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00220,17/01/2026,Mustard Oil 1L,Grocery,5,160
+INV-00220,17/01/2026,Sugar 1kg,Grocery,5,46
+INV-00220,17/01/2026,Eggs Dozen,Dairy,3,84
+INV-00221,17/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00221,17/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00222,17/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00222,17/01/2026,Coffee 100g,Beverages,2,215
+INV-00222,17/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00223,17/01/2026,Eggs Dozen,Dairy,1,84
+INV-00223,17/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00223,17/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00223,17/01/2026,Britannia Bread,Bakery,1,45
+INV-00224,18/01/2026,Surf Excel 1kg,Household,5,130
+INV-00224,18/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00224,18/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00225,18/01/2026,Tata Salt 1kg,Grocery,4,28
+INV-00225,18/01/2026,Surf Excel 1kg,Household,1,130
+INV-00225,18/01/2026,Ghee 500ml,Grocery,5,340
+INV-00226,yesterday,Potato 1kg,Vegetables,1,30
+INV-00226,18/01/2026,Ghee 500ml,Grocery,6,340
+INV-00226,18/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00227,18/01/2026,Tomato 1kg,Vegetables,2,40
+INV-00227,18/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00227,18/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00228,15/08/2099,Amul Milk 1L,Dairy,5,68
+INV-00228,18/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00228,18/01/2026,Ghee 500ml,Grocery,4,340
+INV-00229,18/01/2026,Parle-G 10-pack,Snacks,5,100
+INV-00229,18/01/2026,Surf Excel 1kg,Household,4,130
+INV-00229,18/01/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00229,18/01/2026,Lifebuoy Soap 4-pack,Household,-5,120
+INV-00230,18/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00230,18/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00231,18/01/2026,Haldi Powder 200g,Spices,2,60
+INV-00231,18/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00231,18/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00231,18/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00232,18/01/2026,Tata Salt 1kg,Grocery,5,28
+INV-00232,18/01/2026,Surf Excel 1kg,Household,6,130
+INV-00232,18/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00233,18/01/2026,Britannia Bread,Bakery,3,45
+INV-00234,18/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00234,18/01/2026,Coffee 100g,Beverages,6,215
+INV-00235,18/01/2026,Tomato 1kg,Vegetables,1,40
+INV-00235,18/01/2026,Potato 1kg,Vegetables,1,30
+INV-00236,18/01/2026,Ghee 500ml,Grocery,2,340
+INV-00236,18/01/2026,Sugar 1kg,Grocery,1,46
+INV-00236,18/01/2026,Onion 1kg,Vegetables,5,35
+INV-00237,18/01/2026,Onion 1kg,Vegetables,2,35
+INV-00237,18/01/2026,Mustard Oil 1L,Grocery,3,₹160
+INV-00238,18/01/2026,Potato 1kg,Vegetables,3,30
+INV-00238,18/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00239,18/01/2026,Eggs Dozen,Dairy,2,84
+INV-00239,18/01/2026,Haldi Powder 200g,Spices,1,60
+INV-00240,19/01/2026,Sugar 1kg,Grocery,1,46
+INV-00241,19/01/2026,Ghee 500ml,Grocery,1,340
+INV-00241,19/01/2026,Onion 1kg,Vegetables,2,35
+INV-00241,N/A,Maggi Noodles 12-pack,Snacks,3,168
+INV-00242,19/01/2026,Sugar 1kg,Grocery,6,46
+INV-00243,19/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00243,19/01/2026,Tata Salt 1kg,Grocery,4,28
+INV-00243,19/01/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00243,19/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00244,19/01/2026,Coffee 100g,Beverages,5,215
+INV-00245,19/01/2026,Potato 1kg,Vegetables,6,30
+INV-00245,19/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00246,19/01/2026,Coffee 100g,Beverages,1,215
+INV-00246,19/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00246,19/01/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00247,19/01/2026,Surf Excel 1kg,Household,4,130
+INV-00247,19/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00247,19/01/2026,Amul Milk 1L,Dairy,1,68
+INV-00247,19/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00248,19/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00248,19/01/2026,Sugar 1kg,Grocery,5,46
+INV-00249,19/01/2026,Britannia Bread,Bakery,3,45
+INV-00249,19/01/2026,Potato 1kg,Vegetables,4,30
+INV-00249,19/01/2026,Amul Butter 500g,Dairy,5,285
+INV-00250,19/01/2026,Tata Salt 1kg,Grocery,5,28
+INV-00250,19/01/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00250,19/01/2026,Tomato 1kg,Vegetables,2,40
+INV-00250,19/01/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00251,19/01/2026,Ghee 500ml,Grocery,4,340
+INV-00251,19/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00251,19/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00251,19/01/2026,Coffee 100g,Beverages,1,215
+INV-00252,19/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00252,19/01/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00252,19/01/2026,Surf Excel 1kg,Household,2,130
+INV-00253,19/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00253,19/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00253,19/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00253,19/01/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00254,20/01/2026,Surf Excel 1kg,Household,3,130
+INV-00254,20/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00254,20/01/2026,Tea Powder 250g,Beverages,4,130
+INV-00255,20/01/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00256,20/01/2026,Parle-G 10-pack,Snacks,5,100
+INV-00256,20/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00256,13/13/2026,Onion 1kg,Vegetables,2,35
+INV-00257,20/01/2026,Ghee 500ml,Grocery,3,340
+INV-00257,20/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00257,20/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00257,20/01/2026,Eggs Dozen,Dairy,5,84
+INV-00258,20/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00258,20/01/2026,Eggs Dozen,Dairy,5,84
+INV-00259,20/01/2026,Potato 1kg,Vegetables,6,30
+INV-00260,20/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00260,20/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00260,20/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00261,20/01/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00261,20/01/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00261,20/01/2026,Sugar 1kg,Grocery,4,46
+INV-00262,20/01/2026,Sugar 1kg,Grocery,6,46
+INV-00263,21/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00264,21/01/2026,Britannia Bread,Bakery,4,45
+INV-00264,21/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00265,21/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00265,21/01/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00266,21/01/2026,Toor Dal 1kg,Grocery,2,165
+INV-00267,21/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00267,21/01/2026,Potato 1kg,Vegetables,6,30
+INV-00268,21/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00269,21/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00269,21/01/2026,Potato 1kg,Vegetables,2,30
+INV-00269,21/01/2026,Coffee 100g,Beverages,5,215
+INV-00269,21/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00270,21/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00270,21/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00270,21/01/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00271,21/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00271,21/01/2026,Surf Excel 1kg,Household,4,130
+INV-00271,21/01/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00271,21/01/2026,Toor Dal 1kg,Grocery,1,165
+INV-00272,21/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00273,21/01/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00273,21/01/2026,Sugar 1kg,Grocery,3,46
+INV-00274,21/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00274,21/01/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00274,21/01/2026,Amul Milk 1L,Dairy,2,68
+INV-00275,21/01/2026,Britannia Bread,Bakery,6,45
+INV-00275,21/01/2026,Eggs Dozen,Dairy,2,84
+INV-00276,21/01/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00276,21/01/2026,Britannia Bread,Bakery,4,45
+INV-00276,21/01/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00277,22/01/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00278,22/01/2026,Onion 1kg,Vegetables,4,35
+INV-00278,22/01/2026,Britannia Bread,Bakery,3,45
+INV-00278,22/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00278,22/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00279,22/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00280,22/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00280,22/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00280,22/01/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00280,22/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00281,22/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00281,22/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00281,22/01/2026,Britannia Bread,Bakery,2,45
+INV-00281,22/01/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00282,22/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00282,22/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00283,22/01/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00283,22/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00284,22/01/2026,Ghee 500ml,Grocery,2,340
+INV-00284,22/01/2026,Tata Salt 1kg,Grocery,3,28
+INV-00285,22/01/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00285,22/01/2026,Potato 1kg,Vegetables,6,30
+INV-00280,22/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00286,22/01/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00287,22/01/2026,Coffee 100g,Beverages,5,215
+INV-00287,22/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00287,22/01/2026,Onion 1kg,Vegetables,6,35
+INV-00287,22/01/2026,Surf Excel 1kg,Household,5,130
+INV-00288,22/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00288,22/01/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00288,22/01/2026,Sugar 1kg,Grocery,4,46
+INV-00289,23/01/2026,Haldi Powder 200g,Spices,3,60
+INV-00289,23/01/2026,Onion 1kg,Vegetables,5,35
+INV-00289,23/01/2026,Toor Dal 1kg,Grocery,1,165
+INV-00290,23/01/2026,Coffee 100g,Beverages,3,215
+INV-00290,23/01/2026,Toor Dal 1kg,Grocery,1,165
+INV-00290,23/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00291,23/01/2026,Potato 1kg,Vegetables,5,30
+INV-00292,23/01/2026,Coffee 100g,Beverages,1,215
+INV-00292,23/01/2026,Onion 1kg,Vegetables,4,35
+INV-00292,23/01/2026,Eggs Dozen,Dairy,5,84
+INV-00292,23/01/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00282,22/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00293,23/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00293,23/01/2026,Potato 1kg,Vegetables,5,30
+INV-00294,23/01/2026,Toor Dal 1kg,Grocery,1,165
+INV-00294,23/01/2026,Coffee 100g,Beverages,3,215
+INV-00295,23/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00296,23/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00296,23/01/2026,Ghee 500ml,Grocery,4,340
+INV-00297,23/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00297,23/01/2026,Potato 1kg,Vegetables,3,30
+INV-00297,23/01/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00297,23/01/2026,Parle-G 10-pack,Snacks,4,100
+INV-00298,23/01/2026,Surf Excel 1kg,Household,6,130
+INV-00298,23/01/2026,Potato 1kg,Vegetables,6,30
+INV-00298,23/01/2026,Toor Dal 1kg,Grocery,3,165
+INV-00299,23/01/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00300,23/01/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00300,23/01/2026,Haldi Powder 200g,Spices,2,60
+INV-00300,23/01/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00300,23/01/2026,Surf Excel 1kg,Household,-2,130
+INV-00301,24/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00301,24/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00302,24/01/2026,Sugar 1kg,Grocery,3,46
+INV-00302,24/01/2026,Potato 1kg,Vegetables,5,30
+INV-00302,24/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00302,24/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00303,24/01/2026,Sugar 1kg,Grocery,6,46
+INV-00303,24/01/2026,Surf Excel 1kg,Household,6,130
+INV-00303,24/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00304,24/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00305,24/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00305,24/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00305,24/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00305,24/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00306,24/01/2026,Ghee 500ml,Grocery,2,340
+INV-00306,24/01/2026,Sugar 1kg,Grocery,1,46
+INV-00307,24/01/2026,Tata Salt 1kg,Grocery,5,28
+INV-00307,24/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00307,24/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00308,24/01/2026,Surf Excel 1kg,Household,3,130
+INV-00309,24/01/2026,Potato 1kg,Vegetables,2,30
+INV-00309,24/01/2026,Britannia Bread,Bakery,2,45
+INV-00310,24/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00310,24/01/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00311,24/01/2026,,Grocery,6,165
+INV-00311,24/01/2026,Tea Powder 250g,Beverages,2,130
+INV-00311,24/01/2026,Parle-G 10-pack,Snacks,4,100
+INV-00311,24/01/2026,Surf Excel 1kg,Household,5,130
+INV-00312,24/01/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00312,24/01/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00312,24/01/2026,Coffee 100g,Beverages,2,215
+INV-00313,24/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00313,24/01/2026,Mustard Oil 1L,Grocery,5,160
+INV-00313,13/13/2026,Parle-G 10-pack,Snacks,4,100
+INV-00314,24/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00314,24/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00314,24/01/2026,Britannia Bread,Bakery,2,45
+INV-00314,24/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00315,24/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00315,24/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00316,24/01/2026,Eggs Dozen,Dairy,5,84
+INV-00316,24/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00316,24/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00317,24/01/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00318,25/01/2026,Amul Butter 500g,Dairy,2,285
+INV-00318,25/01/2026,Sugar 1kg,Grocery,4,46
+INV-00318,25/01/2026,Tea Powder 250g,Beverages,3,130
+INV-00318,25/01/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00319,25/01/2026,Toor Dal 1kg,Grocery,2,165
+INV-00319,25/01/2026,Britannia Bread,Bakery,4,45
+INV-00319,25/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00319,25/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00320,25/01/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00320,25/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00321,25/01/2026,Sugar 1kg,Grocery,4,46
+INV-00321,25/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00321,25/01/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00322,25/01/2026,Coffee 100g,Beverages,1,215
+INV-00322,25/01/2026,Potato 1kg,Vegetables,3,30
+INV-00322,25/01/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00322,25/01/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00323,25/01/2026,Tata Salt 1kg,Grocery,3,28
+INV-00323,25/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00323,25/01/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00323,25/01/2026,Ghee 500ml,Grocery,2,340
+INV-00324,25/01/2026,Tomato 1kg,Vegetables,1,40
+INV-00324,25/01/2026,Potato 1kg,Vegetables,4,30
+INV-00324,25/01/2026,Coffee 100g,Beverages,5,215
+INV-00324,25/01/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00325,25/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00326,25/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00326,25/01/2026,Sugar 1kg,Grocery,4,46
+INV-00327,25/01/2026,Potato 1kg,Vegetables,3,30
+INV-00328,25/01/2026,Onion 1kg,Vegetables,2,35
+INV-00328,25/01/2026,Tea Powder 250g,Beverages,6,130
+INV-00329,25/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00330,25/01/2026,Amul Butter 500g,Dairy,5,285
+INV-00331,25/01/2026,Britannia Bread,Bakery,4,45
+INV-00332,25/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00333,26/01/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00333,26/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00333,26/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00334,26/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00335,26/01/2026,Sugar 1kg,Grocery,5,46
+INV-00335,26/01/2026,Toor Dal 1kg,Grocery,3,165
+INV-00335,26/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00336,26/01/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00336,26/01/2026,Surf Excel 1kg,Household,6,130
+INV-00337,26/01/2026,Tomato 1kg,Vegetables,6,40
+INV-00337,26/01/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00337,26/01/2026,Sugar 1kg,Grocery,1,46
+INV-00337,26/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00338,26/01/2026,Toor Dal 1kg,Grocery,1,165
+INV-00338,26/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00339,26/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00339,26/01/2026,Britannia Bread,Bakery,3,45
+INV-00339,26/01/2026,Eggs Dozen,Dairy,1,84
+INV-00340,26/01/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00340,26/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00341,26/01/2026,Haldi Powder 200g,Spices,4,60
+INV-00341,26/01/2026,Tata Salt 1kg,Grocery,4,28
+INV-00341,26/01/2026,Parle-G 10-pack,Snacks,6,100
+INV-00342,26/01/2026,Britannia Bread,Bakery,6,45
+INV-00342,26/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00342,26/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00342,26/01/2026,Amul Milk 1L,Dairy,5,68
+INV-00343,26/01/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00343,26/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00343,26/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00344,27/01/2026,Eggs Dozen,Dairy,3,84
+INV-00344,27/01/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00345,27/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00346,27/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00346,27/01/2026,Coffee 100g,Beverages,4,215
+INV-00346,27/01/2026,Potato 1kg,Vegetables,2,30
+INV-00347,27/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00347,27/01/2026,Coffee 100g,Beverages,5,215
+INV-00347,27/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00347,27/01/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00348,27/01/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00349,27/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00349,27/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00349,27/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00349,27/01/2026,Surf Excel 1kg,Household,5,130
+INV-00350,27/01/2026,Toor Dal 1kg,Grocery,6,165
+INV-00350,27/01/2026,Sugar 1kg,Grocery,3,46
+INV-00350,27/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00350,27/01/2026,Ghee 500ml,Grocery,4,340
+INV-00351,27/01/2026,Potato 1kg,Vegetables,2,30
+INV-00352,27/01/2026,Parle-G 10-pack,Snacks,5,100
+INV-00352,27/01/2026,Coffee 100g,Beverages,2,215
+INV-00352,27/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00352,27/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00353,27/01/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00353,27/01/2026,Tomato 1kg,Vegetables,1,40
+INV-00353,27/01/2026,Haldi Powder 200g,Spices,6,60
+INV-00353,27/01/2026,Ghee 500ml,Grocery,2,340
+INV-00354,27/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00354,27/01/2026,Britannia Bread,Bakery,3,45
+INV-00354,27/01/2026,Eggs Dozen,Dairy,6,84
+INV-00354,27/01/2026,Tata Salt 1kg,Grocery,4,28
+INV-00355,27/01/2026,Potato 1kg,Vegetables,6,30
+INV-00355,27/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00356,27/01/2026,Tata Salt 1kg,Grocery,1,28
+INV-00356,27/01/2026,Sugar 1kg,Grocery,4,46
+INV-00357,27/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00357,27/01/2026,Coffee 100g,Beverages,6,215
+INV-00358,27/01/2026,Surf Excel 1kg,Household,1,130
+INV-00358,27/01/2026,Parle-G 10-pack,Snacks,5,100
+INV-00358,27/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00359,28/01/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00359,28/01/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00359,28/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00360,28/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00360,28/01/2026,Mustard Oil 1L,Grocery,2,160
+INV-00361,28/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00361,28/01/2026,Parle-G 10-pack,Snacks,4,100
+INV-00361,28/01/2026,Eggs Dozen,Dairy,5,84
+INV-00361,28/01/2026,Onion 1kg,Vegetables,2,35
+INV-00362,28/01/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00363,28/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00363,28/01/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00363,28/01/2026,Amul Milk 1L,Dairy,5,68
+INV-00363,28/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00364,28/01/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00364,28/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00365,28/01/2026,Surf Excel 1kg,Household,5,130
+INV-00365,28/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00365,28/01/2026,Parle-G 10-pack,Snacks,5,100
+INV-00365,28/01/2026,Sugar 1kg,Grocery,2,46
+INV-00366,28/01/2026,Tea Powder 250g,Beverages,1,130
+INV-00366,28/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00367,28/01/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00367,28/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00368,28/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00368,28/01/2026,Amul Butter 500g,Dairy,1,285
+INV-00369,28/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00369,28/01/2026,Tomato 1kg,Vegetables,2,40
+INV-00369,28/01/2026,Eggs Dozen,Dairy,6,84
+INV-00370,29/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00371,29/01/2026,Onion 1kg,Vegetables,2,35
+INV-00371,29/01/2026,Sugar 1kg,Grocery,6,46
+INV-00372,29/01/2026,Onion 1kg,Vegetables,1,35
+INV-00372,29/01/2026,Toor Dal 1kg,Grocery,1,165
+INV-00372,29/01/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00373,29/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00373,29/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00373,29/01/2026,,Personal care,5,95
+INV-00374,29/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00375,29/01/2026,Tomato 1kg,Vegetables,2,40
+INV-00375,29/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00375,29/01/2026,Amul Milk 1L,Dairy,4,68
+INV-00376,29/01/2026,Coffee 100g,Beverages,1,215
+INV-00376,29/01/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00376,29/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00377,29/01/2026,Amul Milk 1L,Dairy,5,68
+INV-00377,29/01/2026,Coffee 100g,Beverages,2,215
+INV-00377,29/01/2026,Mustard Oil 1L,Grocery,3,160
+INV-00377,29/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00378,29/01/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00378,29/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00378,29/01/2026,Britannia Bread,Bakery,5,45
+INV-00379,29/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00380,29/01/2026,Tata Salt 1kg,Grocery,2,28
+INV-00380,29/01/2026,Haldi Powder 200g,Spices,1,60
+INV-00380,29/01/2026,Coffee 100g,Beverages,1,215
+INV-00380,29/01/2026,Ghee 500ml,Grocery,3,340
+INV-00381,30/01/2026,Ghee 500ml,Grocery,6,340
+INV-00381,30/01/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00381,30/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00381,30/01/2026,Onion 1kg,Vegetables,2,35
+INV-00382,30/01/2026,Amul Butter 500g,Dairy,4,285
+INV-00382,30/01/2026,Coffee 100g,Beverages,1,215
+INV-00382,30/01/2026,Amul Milk 1L,Dairy,1,68
+INV-00382,30/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00383,30/01/2026,Ghee 500ml,Grocery,1,340
+INV-00383,30/01/2026,Mustard Oil 1L,Grocery,1,160
+INV-00383,30/01/2026,Onion 1kg,Vegetables,3,35
+INV-00383,30/01/2026,Parle-G 10-pack,Snacks,4,100
+INV-00384,30/01/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00384,30/01/2026,Eggs Dozen,Dairy,2,84
+INV-00384,30/01/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00384,30/01/2026,Tata Salt 1kg,Grocery,6,28
+INV-00385,30/01/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00385,30/01/2026,Britannia Bread,Bakery,4,45
+INV-00385,30/01/2026,Parle-G 10-pack,Snacks,1,100
+INV-00386,30/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00386,30/01/2026,Eggs Dozen,Dairy,1,84
+INV-00387,30/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00387,30/01/2026,Coffee 100g,Beverages,5,215
+INV-00387,30/01/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00387,30/01/2026,Eggs Dozen,Dairy,5,84
+INV-00388,30/01/2026,Sugar 1kg,Grocery,1,₹46
+INV-00389,30/01/2026,Parle-G 10-pack,Snacks,2,100
+INV-00389,30/01/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00389,30/01/2026,Eggs Dozen,Dairy,5,84
+INV-00389,30/01/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00390,30/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00390,30/01/2026,Toor Dal 1kg,Grocery,4,165
+INV-00390,30/01/2026,Sugar 1kg,Grocery,5,46
+INV-00390,30/01/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00391,30/01/2026,Potato 1kg,Vegetables,2,30
+INV-00391,30/01/2026,Amul Butter 500g,Dairy,3,285
+INV-00392,30/01/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00392,30/01/2026,Britannia Bread,Bakery,3,45
+INV-00392,30/01/2026,Potato 1kg,Vegetables,5,30
+INV-00393,31/01/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00393,31/01/2026,Onion 1kg,Vegetables,3,35
+INV-00393,31/01/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00393,31/01/2026,Amul Milk 1L,Dairy,6,68
+INV-00394,31/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00395,31/01/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00395,31/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00395,31/01/2026,Tomato 1kg,Vegetables,4,40
+INV-00396,31/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00396,31/01/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00396,31/01/2026,Onion 1kg,Vegetables,6,35
+INV-00397,31/01/2026,Onion 1kg,Vegetables,4,35
+INV-00398,31/01/2026,Amul Butter 500g,Dairy,6,285
+INV-00398,31/01/2026,Tomato 1kg,Vegetables,5,40
+INV-00399,31/01/2026,Sugar 1kg,Grocery,5,46
+INV-00399,31/01/2026,Surf Excel 1kg,Household,6,130
+INV-00399,31/01/2026,Ghee 500ml,Grocery,1,340
+INV-00399,31/01/2026,Toor Dal 1kg,Grocery,2,165
+INV-00400,31/01/2026,Coffee 100g,Beverages,3,215
+INV-00401,31/01/2026,Sugar 1kg,Grocery,4,46
+INV-00401,31/01/2026,Tea Powder 250g,Beverages,5,130
+INV-00401,31/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00401,31/01/2026,Mustard Oil 1L,Grocery,4,160
+INV-00402,31/01/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00403,31/01/2026,Eggs Dozen,Dairy,6,84
+INV-00403,31/01/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00404,31/01/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00404,31/01/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00404,31/01/2026,Coffee 100g,Beverages,3,215
+INV-00404,31/01/2026,Eggs Dozen,Dairy,6,84
+INV-00401,31/01/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00405,31/01/2026,Potato 1kg,Vegetables,2,30
+INV-00405,31/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00405,31/01/2026,Mustard Oil 1L,Grocery,5,160
+INV-00406,31/01/2026,Ghee 500ml,Grocery,3,340
+INV-00406,31/01/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00406,31/01/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00407,31/01/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00407,31/01/2026,Amul Milk 1L,Dairy,3,68
+INV-00407,31/01/2026,Parle-G 10-pack,Snacks,3,100
+INV-00407,31/01/2026,Eggs Dozen,Dairy,1,84
+INV-00408,01/02/2026,Britannia Bread,Bakery,3,45
+INV-00408,01/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00408,01/02/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00408,01/02/2026,Sugar 1kg,Grocery,6,46
+INV-00409,01/02/2026,Parle-G 10-pack,Snacks,4,100
+INV-00410,01/02/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00410,01/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00410,01/02/2026,Mustard Oil 1L,Grocery,3,160
+INV-00411,01/02/2026,Sugar 1kg,Grocery,6,46
+INV-00411,01/02/2026,Tata Salt 1kg,Grocery,5,28
+INV-00411,01/02/2026,Potato 1kg,Vegetables,2,30
+INV-00412,01/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00412,01/02/2026,Surf Excel 1kg,Household,2,130
+INV-00413,01/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00413,01/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00414,01/02/2026,Tata Salt 1kg,Grocery,1,28
+INV-00414,01/02/2026,Surf Excel 1kg,Household,5,130
+INV-00414,01/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00414,01/02/2026,Sugar 1kg,Grocery,4,46
+INV-00415,01/02/2026,Amul Milk 1L,Dairy,3,68
+INV-00415,01/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00415,01/02/2026,Mustard Oil 1L,Grocery,3,160
+INV-00415,01/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00416,01/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00417,01/02/2026,Eggs Dozen,Dairy,6,84
+INV-00417,01/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00418,01/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00418,01/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00419,01/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00419,01/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00419,01/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00419,01/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00420,01/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00421,01/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00421,01/02/2026,Eggs Dozen,Dairy,5,84
+INV-00421,01/02/2026,Amul Butter 500g,Dairy,4,285
+INV-00421,01/02/2026,Amul Milk 1L,Dairy,3,68
+INV-00422,01/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00422,01/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00423,01/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00423,01/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00423,01/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00423,01/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00424,01/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00424,01/02/2026,Potato 1kg,Vegetables,4,30
+INV-00425,02/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00425,02/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00425,02/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00425,02/02/2026,Britannia Bread,Bakery,2,45
+INV-00426,02/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00426,02/02/2026,Ghee 500ml,Grocery,2,340
+INV-00426,02/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00426,02/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00427,02/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00427,02/02/2026,Onion 1kg,Vegetables,1,35
+INV-00427,02/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00428,02/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00428,02/02/2026,Ghee 500ml,Grocery,1,340
+INV-00428,02/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00429,02/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00429,02/02/2026,Britannia Bread,Bakery,6,45
+INV-00424,01/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00429,02/02/2026,Surf Excel 1kg,Household,3,130
+INV-00430,02/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00431,02/02/2026,Potato 1kg,Vegetables,4,30
+INV-00431,02/02/2026,Ghee 500ml,Grocery,2,340
+INV-00431,02/02/2026,Sugar 1kg,Grocery,4,46
+INV-00432,02/02/2026,Tea Powder 250g,Beverages,4,130
+INV-00432,02/02/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00432,02/02/2026,Eggs Dozen,Dairy,6,84
+INV-00433,02/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00433,02/02/2026,Ghee 500ml,Grocery,5,340
+INV-00434,02/02/2026,Amul Butter 500g,Dairy,4,285
+INV-00435,02/02/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00435,02/02/2026,Onion 1kg,Vegetables,5,35
+INV-00435,02/02/2026,Tata Salt 1kg,Grocery,5,28
+INV-00436,02/02/2026,Onion 1kg,Vegetables,2,35
+INV-00436,02/02/2026,Eggs Dozen,Dairy,2,84
+INV-00437,02/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00437,02/02/2026,Coffee 100g,Beverages,2,215
+INV-00437,02/02/2026,Tata Salt 1kg,Grocery,6,₹28
+INV-00438,02/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00438,02/02/2026,Amul Butter 500g,Dairy,2,285
+INV-00438,02/02/2026,Coffee 100g,Beverages,5,215
+INV-00438,02/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00439,02/02/2026,Onion 1kg,Vegetables,6,35
+INV-00439,02/02/2026,Toor Dal 1kg,Grocery,3,165
+INV-00439,02/02/2026,Eggs Dozen,Dairy,6,84
+INV-00439,02/02/2026,Coffee 100g,Beverages,1,215
+INV-00440,03/02/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00440,03/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00440,03/02/2026,Mustard Oil 1L,Grocery,1,160
+INV-00441,03/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00441,03/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00441,03/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00441,03/02/2026,Eggs Dozen,Dairy,1,84
+INV-00442,03/02/2026,Tea Powder 250g,Beverages,2,130
+INV-00442,03/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00442,03/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00443,03/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00443,03/02/2026,Britannia Bread,Bakery,6,45
+INV-00443,03/02/2026,Coffee 100g,Beverages,5,215
+INV-00443,03/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00444,03/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00444,03/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00444,03/02/2026,Eggs Dozen,Dairy,2,84
+INV-00445,03/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00445,03/02/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00446,03/02/2026,Surf Excel 1kg,Household,5,130
+INV-00446,03/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00446,03/02/2026,Eggs Dozen,Dairy,2,84
+INV-00446,03/02/2026,Tea Powder 250g,Beverages,2,130
+INV-00447,03/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00447,03/02/2026,Sugar 1kg,Grocery,1,46
+INV-00447,03/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00447,03/02/2026,Mustard Oil 1L,Grocery,6,160
+INV-00448,03/02/2026,Potato 1kg,Vegetables,2,30
+INV-00448,03/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00448,03/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00448,03/02/2026,Ghee 500ml,Grocery,5,340
+INV-00449,03/02/2026,Coffee 100g,Beverages,5,215
+INV-00450,03/02/2026,Ghee 500ml,Grocery,6,340
+INV-00451,03/02/2026,Britannia Bread,Bakery,4,45
+INV-00452,04/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00452,04/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00453,04/02/2026,Ghee 500ml,Grocery,3,340
+INV-00453,04/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00453,04/02/2026,Onion 1kg,Vegetables,5,35
+INV-00454,04/02/2026,Ghee 500ml,Grocery,6,340
+INV-00454,04/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00454,04/02/2026,Sugar 1kg,Grocery,2,46
+INV-00455,04/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00455,04/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00455,04/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00455,04/02/2026,Eggs Dozen,Dairy,6,84
+INV-00456,04/02/2026,Eggs Dozen,Dairy,6,84
+INV-00451,03/02/2026,Britannia Bread,Bakery,4,45
+INV-00456,04/02/2026,Amul Milk 1L,Dairy,6,68
+INV-00456,04/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00456,04/02/2026,Parle-G 10-pack,Snacks,5,100
+INV-00462,05/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00457,04/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00457,04/02/2026,Tea Powder 250g,Beverages,4,130
+INV-00457,04/02/2026,Sugar 1kg,Grocery,2,46
+INV-00458,04/02/2026,Ghee 500ml,Grocery,4,340
+INV-00458,04/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00458,04/02/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00458,04/02/2026,Sugar 1kg,Grocery,4,46
+INV-00459,04/02/2026,Eggs Dozen,Dairy,2,84
+INV-00459,04/02/2026,Amul Butter 500g,Dairy,3,285
+INV-00459,04/02/2026,Sugar 1kg,Grocery,2,46
+INV-00459,04/02/2026,Britannia Bread,Bakery,3,45
+INV-00460,04/02/2026,Coffee 100g,Beverages,3,215
+INV-00461,04/02/2026,Eggs Dozen,Dairy,6,84
+INV-00462,05/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00462,05/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00463,05/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00464,05/02/2026,Amul Milk 1L,Dairy,3,68
+INV-00464,05/02/2026,Mustard Oil 1L,Grocery,3,160
+INV-00465,05/02/2026,Mustard Oil 1L,Grocery,2,160
+INV-00466,05/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00467,N/A,Lifebuoy Soap 4-pack,Household,6,120
+INV-00467,05/02/2026,Potato 1kg,Vegetables,2,30
+INV-00468,05/02/2026,Ghee 500ml,Grocery,3,340
+INV-00468,05/02/2026,Eggs Dozen,Dairy,4,84
+INV-00468,05/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00468,05/02/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00469,05/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00469,05/02/2026,Haldi Powder 200g,Spices,4,60
+INV-00469,05/02/2026,Parle-G 10-pack,Snacks,4,100
+INV-00470,05/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00471,05/02/2026,Mustard Oil 1L,Grocery,4,160
+INV-00471,05/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00471,05/02/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00472,05/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00472,05/02/2026,Sugar 1kg,Grocery,3,46
+INV-00473,05/02/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00473,05/02/2026,Sugar 1kg,Grocery,4,46
+INV-00473,05/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00473,05/02/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00474,05/02/2026,Eggs Dozen,Dairy,3,84
+INV-00474,05/02/2026,Tomato 1kg,Vegetables,4,40
+INV-00474,05/02/2026,Surf Excel 1kg,Household,6,130
+INV-00474,05/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00475,05/02/2026,Coffee 100g,Beverages,2,215
+INV-00475,05/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00475,05/02/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00475,05/02/2026,Parle-G 10-pack,Snacks,5,100
+INV-00476,05/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00476,05/02/2026,Eggs Dozen,Dairy,1,84
+INV-00476,05/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00476,05/02/2026,Toor Dal 1kg,Grocery,6,165
+INV-00477,06/02/2026,Tea Powder 250g,Beverages,2,130
+INV-00478,06/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00478,06/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00479,06/02/2026,Amul Butter 500g,Dairy,3,285
+INV-00479,06/02/2026,Coffee 100g,Beverages,1,215
+INV-00468,05/02/2026,Eggs Dozen,Dairy,4,84
+INV-00472,05/02/2026,Sugar 1kg,Grocery,3,46
+INV-00480,06/02/2026,Surf Excel 1kg,Household,5,130
+INV-00480,06/02/2026,Amul Milk 1L,Dairy,4,68
+INV-00480,06/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00480,06/02/2026,Eggs Dozen,Dairy,1,84
+INV-00481,06/02/2026,Eggs Dozen,Dairy,5,84
+INV-00481,06/02/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00481,06/02/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00482,06/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00482,06/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00482,06/02/2026,Amul Butter 500g,Dairy,5,285
+INV-00475,05/02/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00482,06/02/2026,Sugar 1kg,Grocery,5,46
+INV-00483,06/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00483,06/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00483,06/02/2026,Britannia Bread,Bakery,4,45
+INV-00484,06/02/2026,Onion 1kg,Vegetables,6,35
+INV-00484,06/02/2026,Ghee 500ml,Grocery,1,340
+INV-00484,06/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00484,06/02/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00485,06/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00486,07/02/2026,Eggs Dozen,Dairy,1,84
+INV-00486,07/02/2026,Amul Milk 1L,Dairy,6,68
+INV-00486,07/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00486,07/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00487,07/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00488,07/02/2026,Onion 1kg,Vegetables,3,35
+INV-00487,07/02/2026,Tomato 1kg,Vegetables,5,40
+INV-00487,07/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00487,07/02/2026,Onion 1kg,Vegetables,2,35
+INV-00488,07/02/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00488,07/02/2026,Onion 1kg,Vegetables,3,35
+INV-00489,07/02/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00490,07/02/2026,Eggs Dozen,Dairy,1,84
+INV-00490,07/02/2026,Onion 1kg,Vegetables,2,35
+INV-00490,07/02/2026,Surf Excel 1kg,Household,3,130
+INV-00491,07/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00492,07/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00492,07/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00493,07/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00493,07/02/2026,Onion 1kg,Vegetables,4,35
+INV-00493,07/02/2026,Ghee 500ml,Grocery,6,340
+INV-00494,07/02/2026,Britannia Bread,Bakery,2,45
+INV-00494,07/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00494,07/02/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00495,07/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00496,07/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00496,07/02/2026,Tata Salt 1kg,Grocery,1,28
+INV-00496,07/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00497,07/02/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00497,07/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00497,07/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00497,07/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00498,07/02/2026,Eggs Dozen,Dairy,2,84
+INV-00498,07/02/2026,Britannia Bread,Bakery,6,45
+INV-00498,07/02/2026,Tea Powder 250g,Beverages,5,130
+INV-00499,07/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00499,07/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00499,07/02/2026,Potato 1kg,Vegetables,1,30
+INV-00499,07/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00500,07/02/2026,Sugar 1kg,Grocery,6,46
+INV-00500,07/02/2026,Britannia Bread,Bakery,2,45
+INV-00500,07/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00501,07/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00501,07/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00501,07/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00501,07/02/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00502,08/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00502,08/02/2026,Sugar 1kg,Grocery,4,46
+INV-00502,08/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00503,08/02/2026,Tata Salt 1kg,Grocery,5,28
+INV-00503,08/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00503,08/02/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00503,08/02/2026,Parle-G 10-pack,Snacks,5,100
+INV-00504,08/02/2026,Britannia Bread,Bakery,4,45
+INV-00504,08/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00504,08/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00505,08/02/2026,Onion 1kg,Vegetables,2,35
+INV-00505,08/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00506,08/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00506,08/02/2026,Sugar 1kg,Grocery,4,46
+INV-00506,08/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00506,08/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00507,08/02/2026,Tea Powder 250g,Beverages,4,130
+INV-00507,08/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00508,08/02/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00508,08/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00508,08/02/2026,Haldi Powder 200g,Spices,4,60
+INV-00508,08/02/2026,Ghee 500ml,Grocery,5,340
+INV-00509,08/02/2026,Coffee 100g,Beverages,2,215
+INV-00509,08/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00501,07/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00510,08/02/2026,Britannia Bread,Bakery,3,45
+INV-00511,08/02/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00511,08/02/2026,Coffee 100g,Beverages,2,215
+INV-00511,08/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00511,08/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00512,08/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00512,08/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00513,08/02/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00513,08/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00513,08/02/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00514,08/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00514,08/02/2026,Britannia Bread,Bakery,4,45
+INV-00515,08/02/2026,Tata Salt 1kg,Grocery,5,28
+INV-00515,08/02/2026,Onion 1kg,Vegetables,5,35
+INV-00515,08/02/2026,Mustard Oil 1L,Grocery,2,160
+INV-00516,08/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00517,08/02/2026,Coffee 100g,Beverages,6,215
+INV-00517,08/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00518,08/02/2026,Surf Excel 1kg,Household,3,130
+INV-00518,08/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00518,08/02/2026,Sugar 1kg,Grocery,3,46
+INV-00518,08/02/2026,Tomato 1kg,Vegetables,6,40
+INV-00519,08/02/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00519,08/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00520,08/02/2026,Potato 1kg,Vegetables,5,30
+INV-00520,08/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00520,08/02/2026,Onion 1kg,Vegetables,6,35
+INV-00520,08/02/2026,Britannia Bread,Bakery,4,45
+INV-00521,09/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00522,09/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00523,09/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00523,09/02/2026,Tomato 1kg,Vegetables,5,40
+INV-00523,09/02/2026,Potato 1kg,Vegetables,6,30
+INV-00524,09/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00524,09/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00524,09/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00524,09/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00525,09/02/2026,Coffee 100g,Beverages,4,215
+INV-00525,09/02/2026,Parle-G 10-pack,Snacks,4,100
+INV-00526,09/02/2026,Parle-G 10-pack,Snacks,4,100
+INV-00526,09/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00527,09/02/2026,Tea Powder 250g,Beverages,6,130
+INV-00527,09/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00527,09/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00528,09/02/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00528,09/02/2026,Coffee 100g,Beverages,4,215
+INV-00528,09/02/2026,Mustard Oil 1L,Grocery,3,160
+INV-00529,09/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00529,09/02/2026,Coffee 100g,Beverages,3,215
+INV-00529,09/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00529,09/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00531,09/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00530,09/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00531,09/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00532,09/02/2026,Surf Excel 1kg,Household,2,130
+INV-00533,09/02/2026,Amul Butter 500g,Dairy,5,285
+INV-00533,09/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00534,10/02/2026,Coffee 100g,Beverages,2,215
+INV-00534,10/02/2026,Ghee 500ml,Grocery,2,340
+INV-00534,10/02/2026,Britannia Bread,Bakery,6,45
+INV-00534,10/02/2026,Tomato 1kg,Vegetables,6,40
+INV-00535,10/02/2026,Britannia Bread,Bakery,2,45
+INV-00535,10/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00535,10/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00535,10/02/2026,Potato 1kg,Vegetables,4,30
+INV-00536,10/02/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00536,10/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00536,10/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00536,10/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00537,10/02/2026,Parle-G 10-pack,Snacks,2,100
+INV-00537,10/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00538,10/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00539,10/02/2026,Amul Butter 500g,Dairy,4,285
+INV-00539,10/02/2026,Tomato 1kg,Vegetables,5,40
+INV-00539,10/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00539,10/02/2026,Potato 1kg,Vegetables,5,30
+INV-00540,10/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00541,10/02/2026,Potato 1kg,Vegetables,3,30
+INV-00541,10/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00541,10/02/2026,Surf Excel 1kg,Household,5,130
+INV-00541,10/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00542,10/02/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00542,10/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00543,10/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00544,10/02/2026,Amul Butter 500g,Dairy,4,285
+INV-00544,10/02/2026,Britannia Bread,Bakery,5,45
+INV-00545,11/02/2026,Tea Powder 250g,Beverages,5,130
+INV-00545,11/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00545,11/02/2026,Amul Milk 1L,Dairy,6,68
+INV-00545,11/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00546,11/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00546,11/02/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00547,11/02/2026,Coffee 100g,Beverages,3,215
+INV-00547,11/02/2026,Potato 1kg,Vegetables,1,30
+INV-00547,11/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00548,11/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00548,11/02/2026,Britannia Bread,Bakery,5,45
+INV-00549,11/02/2026,Tea Powder 250g,Beverages,4,130
+INV-00549,11/02/2026,Surf Excel 1kg,Household,4,130
+INV-00549,11/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00549,11/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00550,11/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00551,11/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00551,11/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00551,11/02/2026,Ghee 500ml,Grocery,2,340
+INV-00552,11/02/2026,Onion 1kg,Vegetables,5,35
+INV-00552,11/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00552,11/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00552,11/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00553,11/02/2026,Haldi Powder 200g,Spices,5,60
+INV-00554,11/02/2026,Eggs Dozen,Dairy,6,84
+INV-00554,11/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00554,11/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00555,12/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00555,12/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00555,12/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00555,12/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00556,12/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00556,12/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00556,12/02/2026,Coffee 100g,Beverages,2,215
+INV-00557,12/02/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00557,12/02/2026,Potato 1kg,Vegetables,2,30
+INV-00557,12/02/2026,Tomato 1kg,Vegetables,5,40
+INV-00558,12/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00558,12/02/2026,Toor Dal 1kg,Grocery,3,165
+INV-00559,12/02/2026,Potato 1kg,Vegetables,3,30
+INV-00559,12/02/2026,Eggs Dozen,Dairy,6,84
+INV-00559,12/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00560,12/02/2026,Onion 1kg,Vegetables,6,35
+INV-00560,12/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00551,11/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00560,12/02/2026,Amul Butter 500g,Dairy,2,285
+INV-00561,12/02/2026,Toor Dal 1kg,Grocery,6,165
+INV-00561,12/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00561,12/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00561,12/02/2026,Sugar 1kg,Grocery,2,46
+INV-00562,12/02/2026,Ghee 500ml,Grocery,4,340
+INV-00562,12/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00562,12/02/2026,Surf Excel 1kg,Household,2,130
+INV-00563,12/02/2026,Tomato 1kg,Vegetables,4,40
+INV-00563,12/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00563,12/02/2026,Britannia Bread,Bakery,6,45
+INV-00564,12/02/2026,Britannia Bread,Bakery,5,45
+INV-00565,13/02/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00565,13/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00565,13/02/2026,Coffee 100g,Beverages,5,215
+INV-00566,13/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00567,13/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00568,13/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00568,13/02/2026,Eggs Dozen,Dairy,4,84
+INV-00568,13/02/2026,Britannia Bread,Bakery,2,45
+INV-00569,13/02/2026,Haldi Powder 200g,Spices,5,60
+INV-00569,13/02/2026,,Snacks,2,168
+INV-00569,13/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00569,13/02/2026,Eggs Dozen,Dairy,4,84
+INV-00564,12/02/2026,Britannia Bread,Bakery,5,45
+INV-00570,13/02/2026,Surf Excel 1kg,Household,1,130
+INV-00570,13/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00570,13/02/2026,Toor Dal 1kg,Grocery,6,165
+INV-00571,13/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00571,13/02/2026,Tata Salt 1kg,Grocery,1,28
+INV-00571,13/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00571,13/02/2026,Coffee 100g,Beverages,2,215
+INV-00572,13/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00572,13/02/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00573,13/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00574,13/02/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00574,13/02/2026,Parle-G 10-pack,Snacks,2,100
+INV-00574,13/02/2026,Surf Excel 1kg,Household,1,130
+INV-00575,13/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00575,13/02/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00575,13/02/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00575,13/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00576,yesterday,Basmati Rice 5kg,Grocery,2,540
+INV-00577,13/02/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00577,13/02/2026,Sugar 1kg,Grocery,6,46
+INV-00577,13/02/2026,Onion 1kg,Vegetables,4,35
+INV-00577,13/02/2026,Ghee 500ml,Grocery,1,340
+INV-00578,13/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00579,14/02/2026,Tea Powder 250g,Beverages,6,130
+INV-00580,14/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00580,14/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00581,14/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00582,14/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00583,14/02/2026,Sugar 1kg,Grocery,2,46
+INV-00583,14/02/2026,Britannia Bread,Bakery,6,45
+INV-00583,14/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00584,14/02/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00584,14/02/2026,Amul Butter 500g,Dairy,1,285
+INV-00585,14/02/2026,Coffee 100g,Beverages,6,215
+INV-00585,14/02/2026,Parle-G 10-pack,Snacks,2,100
+INV-00586,14/02/2026,Tea Powder 250g,Beverages,6,130
+INV-00586,14/02/2026,Potato 1kg,Vegetables,4,30
+INV-00587,14/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00587,14/02/2026,Tata Salt 1kg,Grocery,1,28
+INV-00588,14/02/2026,Parle-G 10-pack,Snacks,2,100
+INV-00588,14/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00588,14/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00588,14/02/2026,Sugar 1kg,Grocery,1,46
+INV-00589,14/02/2026,Eggs Dozen,Dairy,5,84
+INV-00589,14/02/2026,Potato 1kg,Vegetables,6,30
+INV-00590,14/02/2026,Dettol Handwash 500ml,Personal care,6,₹95
+INV-00590,14/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00590,14/02/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00591,14/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00591,14/02/2026,Britannia Bread,Bakery,6,45
+INV-00592,14/02/2026,Ghee 500ml,Grocery,4,340
+INV-00593,14/02/2026,Tata Salt 1kg,Grocery,5,₹28
+INV-00593,14/02/2026,Ghee 500ml,Grocery,1,340
+INV-00593,14/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00593,14/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00594,14/02/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00594,14/02/2026,Sugar 1kg,Grocery,4,46
+INV-00594,14/02/2026,Britannia Bread,Bakery,3,45
+INV-00595,14/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00595,14/02/2026,Amul Milk 1L,Dairy,1,68
+INV-00596,14/02/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00597,14/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00597,14/02/2026,Britannia Bread,Bakery,3,45
+INV-00598,15/02/2026,Tea Powder 250g,Beverages,6,130
+INV-00598,15/02/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00598,15/02/2026,Britannia Bread,Bakery,5,45
+INV-00598,15/02/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00599,15/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00599,15/02/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00600,15/02/2026,Sugar 1kg,Grocery,3,46
+INV-00600,15/02/2026,Eggs Dozen,Dairy,4,84
+INV-00601,15/02/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00602,15/02/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00602,15/02/2026,Ghee 500ml,Grocery,1,340
+INV-00602,15/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00602,15/02/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00603,15/02/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00604,15/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00604,15/02/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00605,15/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00606,15/02/2026,Amul Butter 500g,Dairy,2,285
+INV-00606,15/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00606,15/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00607,15/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00607,15/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00607,15/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00608,15/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00608,15/02/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00608,15/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00609,15/02/2026,Amul Milk 1L,Dairy,4,68
+INV-00610,15/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00610,15/02/2026,Amul Milk 1L,Dairy,3,68
+INV-00610,15/02/2026,Onion 1kg,Vegetables,2,35
+INV-00611,15/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00611,15/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00611,15/02/2026,Onion 1kg,Vegetables,1,35
+INV-00612,15/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00612,15/02/2026,Amul Butter 500g,Dairy,1,285
+INV-00613,15/02/2026,Ghee 500ml,Grocery,1,340
+INV-00614,15/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00614,15/02/2026,Britannia Bread,Bakery,5,45
+INV-00614,15/02/2026,Sugar 1kg,Grocery,6,46
+INV-00614,15/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00615,15/02/2026,Ghee 500ml,Grocery,3,340
+INV-00615,15/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00615,15/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00615,15/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00616,16/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00617,16/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00618,16/02/2026,Britannia Bread,Bakery,1,45
+INV-00619,16/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00619,16/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00619,16/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00619,16/02/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00620,16/02/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00620,16/02/2026,Onion 1kg,Vegetables,6,35
+INV-00621,16/02/2026,Coffee 100g,Beverages,5,215
+INV-00621,31/02/2026,Parle-G 10-pack,Snacks,4,100
+INV-00622,16/02/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00622,16/02/2026,Eggs Dozen,Dairy,2,84
+INV-00623,16/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00624,16/02/2026,Eggs Dozen,Dairy,6,84
+INV-00624,16/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00625,16/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00626,16/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00626,16/02/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00626,16/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00626,16/02/2026,Mustard Oil 1L,Grocery,4,160
+INV-00627,17/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00627,17/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00628,17/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00628,17/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00629,17/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00629,17/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00629,17/02/2026,Onion 1kg,Vegetables,6,35
+INV-00629,17/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00630,17/02/2026,Onion 1kg,Vegetables,5,35
+INV-00631,17/02/2026,Tea Powder 250g,Beverages,6,130
+INV-00632,17/02/2026,Ghee 500ml,Grocery,3,340
+INV-00632,17/02/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00633,17/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00633,17/02/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00633,17/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00633,17/02/2026,Coffee 100g,Beverages,2,215
+INV-00634,17/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00634,17/02/2026,Onion 1kg,Vegetables,2,35
+INV-00635,17/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00636,18/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00636,18/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00636,18/02/2026,Eggs Dozen,Dairy,4,84
+INV-00637,18/02/2026,Coffee 100g,Beverages,1,215
+INV-00637,18/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00637,18/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00638,18/02/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00638,18/02/2026,Potato 1kg,Vegetables,3,30
+INV-00638,18/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00639,18/02/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00640,18/02/2026,Britannia Bread,Bakery,6,45
+INV-00640,18/02/2026,Amul Butter 500g,Dairy,3,285
+INV-00640,18/02/2026,Toor Dal 1kg,Grocery,3,165
+INV-00641,18/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00641,18/02/2026,Britannia Bread,Bakery,5,45
+INV-00642,18/02/2026,Tata Salt 1kg,Grocery,1,28
+INV-00642,18/02/2026,Coffee 100g,Beverages,2,215
+INV-00643,18/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00644,18/02/2026,Sugar 1kg,Grocery,4,46
+INV-00644,18/02/2026,Mustard Oil 1L,Grocery,3,160
+INV-00645,18/02/2026,Onion 1kg,Vegetables,5,35
+INV-00646,18/02/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00646,18/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00646,18/02/2026,Mustard Oil 1L,Grocery,2,160
+INV-00647,18/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00648,19/02/2026,Toor Dal 1kg,Grocery,6,165
+INV-00648,19/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00648,19/02/2026,Onion 1kg,Vegetables,4,35
+INV-00648,19/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00649,19/02/2026,Surf Excel 1kg,Household,2,130
+INV-00649,19/02/2026,Tea Powder 250g,Beverages,2,130
+INV-00649,19/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00649,19/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00650,19/02/2026,Sugar 1kg,Grocery,6,46
+INV-00650,19/02/2026,Toor Dal 1kg,Grocery,3,165
+INV-00650,19/02/2026,Potato 1kg,Vegetables,4,30
+INV-00650,19/02/2026,Ghee 500ml,Grocery,4,340
+INV-00651,19/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00651,19/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00651,19/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00651,19/02/2026,Britannia Bread,Bakery,6,45
+INV-00652,19/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00652,19/02/2026,Eggs Dozen,Dairy,4,84
+INV-00653,19/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00653,19/02/2026,Eggs Dozen,Dairy,5,84
+INV-00653,19/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00654,19/02/2026,Haldi Powder 200g,Spices,5,60
+INV-00654,19/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00654,19/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00654,19/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00655,19/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00656,19/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00656,19/02/2026,Onion 1kg,Vegetables,1,35
+INV-00656,19/02/2026,Ghee 500ml,Grocery,2,340
+INV-00657,20/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00657,20/02/2026,Eggs Dozen,Dairy,1,84
+INV-00658,20/02/2026,Onion 1kg,Vegetables,3,35
+INV-00658,20/02/2026,Britannia Bread,Bakery,2,45
+INV-00659,20/02/2026,Ghee 500ml,Grocery,3,340
+INV-00659,20/02/2026,Onion 1kg,Vegetables,6,35
+INV-00660,20/02/2026,Onion 1kg,Vegetables,6,35
+INV-00660,20/02/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00660,20/02/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00661,20/02/2026,Onion 1kg,Vegetables,4,35
+INV-00661,20/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00662,20/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00662,20/02/2026,Amul Milk 1L,Dairy,1,68
+INV-00662,20/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00663,20/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00663,20/02/2026,Amul Butter 500g,Dairy,1,285
+INV-00664,20/02/2026,Potato 1kg,Vegetables,3,30
+INV-00664,20/02/2026,Mustard Oil 1L,Grocery,6,160
+INV-00664,20/02/2026,Sugar 1kg,Grocery,2,46
+INV-00665,20/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00665,20/02/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00665,20/02/2026,Sugar 1kg,Grocery,2,46
+INV-00666,20/02/2026,Amul Butter 500g,Dairy,3,285
+INV-00667,20/02/2026,Parle-G 10-pack,Snacks,6,₹100
+INV-00668,20/02/2026,Onion 1kg,Vegetables,3,35
+INV-00668,20/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00668,20/02/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00668,20/02/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00669,20/02/2026,Tomato 1kg,Vegetables,6,40
+INV-00669,20/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00669,20/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00669,20/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00670,20/02/2026,Ghee 500ml,Grocery,2,340
+INV-00670,20/02/2026,Surf Excel 1kg,Household,4,130
+INV-00670,20/02/2026,Onion 1kg,Vegetables,3,35
+INV-00671,21/02/2026,Sugar 1kg,Grocery,1,46
+INV-00671,21/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00671,21/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00672,21/02/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00672,21/02/2026,Onion 1kg,Vegetables,3,35
+INV-00672,21/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00672,21/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00673,21/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00674,21/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00674,21/02/2026,Sunflower Oil 1L,Grocery,-1,145
+INV-00674,21/02/2026,Ghee 500ml,Grocery,2,340
+INV-00675,21/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00676,21/02/2026,Coffee 100g,Beverages,2,215
+INV-00676,21/02/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00676,yesterday,Haldi Powder 200g,Spices,6,60
+INV-00677,21/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00678,21/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00679,21/02/2026,Britannia Bread,Bakery,4,45
+INV-00680,21/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00680,21/02/2026,Tea Powder 250g,Beverages,5,130
+INV-00680,21/02/2026,Amul Milk 1L,Dairy,4,68
+INV-00680,21/02/2026,Britannia Bread,Bakery,1,45
+INV-00681,21/02/2026,Onion 1kg,Vegetables,2,35
+INV-00681,21/02/2026,Tomato 1kg,Vegetables,2,40
+INV-00681,21/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00681,21/02/2026,Surf Excel 1kg,Household,1,130
+INV-00682,21/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00683,21/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00683,21/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00683,21/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00684,21/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00684,21/02/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00685,21/02/2026,Potato 1kg,Vegetables,1,30
+INV-00685,21/02/2026,Amul Milk 1L,Dairy,4,68
+INV-00685,21/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00686,21/02/2026,Potato 1kg,Vegetables,2,30
+INV-00686,21/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00687,21/02/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00688,21/02/2026,Tea Powder 250g,Beverages,5,130
+INV-00688,21/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00689,22/02/2026,Surf Excel 1kg,Household,1,130
+INV-00689,22/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00689,22/02/2026,Ghee 500ml,Grocery,4,340
+INV-00690,22/02/2026,,Grocery,4,46
+INV-00690,22/02/2026,Toor Dal 1kg,Grocery,1,165
+INV-00690,22/02/2026,Parle-G 10-pack,Snacks,3,abc
+INV-00690,22/02/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00691,22/02/2026,Mustard Oil 1L,Grocery,6,160
+INV-00691,22/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00691,22/02/2026,Basmati Rice 5kg,Grocery,-1,540
+INV-00691,22/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00692,22/02/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00693,22/02/2026,Amul Milk 1L,Dairy,6,68
+INV-00693,22/02/2026,Surf Excel 1kg,Household,5,130
+INV-00693,22/02/2026,Haldi Powder 200g,Spices,4,60
+INV-00684,21/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00693,22/02/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00694,22/02/2026,Britannia Bread,Bakery,4,45
+INV-00694,22/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00694,22/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00695,22/02/2026,Coffee 100g,Beverages,1,215
+INV-00695,22/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00695,22/02/2026,Ghee 500ml,Grocery,6,340
+INV-00695,22/02/2026,Onion 1kg,Vegetables,6,35
+INV-00696,22/02/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00697,22/02/2026,Eggs Dozen,Dairy,5,84
+INV-00697,22/02/2026,Tea Powder 250g,Beverages,2,130
+INV-00697,22/02/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00698,22/02/2026,Britannia Bread,Bakery,5,45
+INV-00699,22/02/2026,Eggs Dozen,Dairy,2,84
+INV-00699,22/02/2026,Surf Excel 1kg,Household,4,130
+INV-00699,22/02/2026,Amul Milk 1L,Dairy,3,68
+INV-00699,22/02/2026,Onion 1kg,Vegetables,1,35
+INV-00700,22/02/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00700,22/02/2026,Toor Dal 1kg,Grocery,5,165
+INV-00700,22/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00700,22/02/2026,Onion 1kg,Vegetables,5,35
+INV-00701,22/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00701,22/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00702,22/02/2026,Mustard Oil 1L,Grocery,1,160
+INV-00702,22/02/2026,Sugar 1kg,Grocery,4,46
+INV-00703,22/02/2026,Surf Excel 1kg,Household,4,130
+INV-00704,22/02/2026,Tomato 1kg,Vegetables,5,40
+INV-00704,22/02/2026,Sugar 1kg,Grocery,3,46
+INV-00705,22/02/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00705,22/02/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00705,22/02/2026,Britannia Bread,Bakery,5,45
+INV-00706,22/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00706,22/02/2026,Amul Butter 500g,Dairy,6,285
+INV-00706,22/02/2026,Coffee 100g,Beverages,5,215
+INV-00707,23/02/2026,Tata Salt 1kg,Grocery,5,28
+INV-00707,23/02/2026,Tea Powder 250g,Beverages,5,130
+INV-00707,23/02/2026,Sugar 1kg,Grocery,1,46
+INV-00707,23/02/2026,Onion 1kg,Vegetables,1,35
+INV-00708,23/02/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00709,15/08/2099,Tea Powder 250g,Beverages,6,130
+INV-00709,23/02/2026,Haldi Powder 200g,Spices,4,60
+INV-00709,23/02/2026,Britannia Bread,Bakery,5,45
+INV-00710,23/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00710,23/02/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00710,23/02/2026,Haldi Powder 200g,Spices,5,60
+INV-00710,23/02/2026,Britannia Bread,Bakery,6,45
+INV-00711,23/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00711,23/02/2026,Britannia Bread,Bakery,1,45
+INV-00711,23/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00711,23/02/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00712,23/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00712,23/02/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00712,23/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00713,23/02/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00713,23/02/2026,Surf Excel 1kg,Household,3,130
+INV-00713,23/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00713,23/02/2026,Ghee 500ml,Grocery,4,340
+INV-00714,23/02/2026,Haldi Powder 200g,Spices,5,60
+INV-00714,23/02/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00714,23/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00715,23/02/2026,Coffee 100g,Beverages,4,215
+INV-00715,23/02/2026,Mustard Oil 1L,Grocery,6,160
+INV-00716,23/02/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00716,23/02/2026,Amul Butter 500g,Dairy,2,285
+INV-00716,23/02/2026,Parle-G 10-pack,Snacks,1,100
+INV-00716,23/02/2026,Toor Dal 1kg,Grocery,3,165
+INV-00717,23/02/2026,Sugar 1kg,Grocery,1,46
+INV-00717,23/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00717,23/02/2026,Amul Butter 500g,Dairy,2,285
+INV-00717,23/02/2026,Onion 1kg,Vegetables,2,35
+INV-00718,23/02/2026,Ghee 500ml,Grocery,1,340
+INV-00719,23/02/2026,Toor Dal 1kg,Grocery,3,165
+INV-00719,23/02/2026,Parle-G 10-pack,Snacks,3,100
+INV-00719,23/02/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00719,23/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00720,24/02/2026,Surf Excel 1kg,Household,1,130
+INV-00721,24/02/2026,Parle-G 10-pack,Snacks,5,100
+INV-00721,24/02/2026,Amul Milk 1L,Dairy,4,68
+INV-00722,24/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00722,24/02/2026,Onion 1kg,Vegetables,3,35
+INV-00723,24/02/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00723,24/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00723,24/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00724,24/02/2026,Britannia Bread,Bakery,1,45
+INV-00725,24/02/2026,Onion 1kg,Vegetables,2,35
+INV-00725,24/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00726,24/02/2026,Surf Excel 1kg,Household,3,130
+INV-00726,24/02/2026,Mustard Oil 1L,Grocery,6,160
+INV-00727,24/02/2026,Amul Butter 500g,Dairy,1,285
+INV-00727,24/02/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00727,24/02/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00727,24/02/2026,Surf Excel 1kg,Household,6,130
+INV-00728,24/02/2026,Potato 1kg,Vegetables,2,30
+INV-00728,24/02/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00729,24/02/2026,,Household,4,120
+INV-00729,24/02/2026,Tomato 1kg,Vegetables,4,40
+INV-00729,24/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00730,24/02/2026,Haldi Powder 200g,Spices,6,60
+INV-00730,24/02/2026,Mustard Oil 1L,Grocery,5,160
+INV-00730,24/02/2026,Coffee 100g,Beverages,5,215
+INV-00730,24/02/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00731,24/02/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00732,25/02/2026,Eggs Dozen,Dairy,5,84
+INV-00732,25/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00732,25/02/2026,Potato 1kg,Vegetables,3,30
+INV-00733,25/02/2026,Amul Milk 1L,Dairy,1,68
+INV-00734,25/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00734,25/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00734,25/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00735,25/02/2026,Mustard Oil 1L,Grocery,2,160
+INV-00735,25/02/2026,Sugar 1kg,Grocery,1,46
+INV-00735,25/02/2026,Amul Butter 500g,Dairy,5,285
+INV-00736,25/02/2026,,Household,1,130
+INV-00736,25/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00736,25/02/2026,Sugar 1kg,Grocery,4,46
+INV-00736,25/02/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00737,25/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00737,25/02/2026,Britannia Bread,Bakery,5,45
+INV-00737,25/02/2026,Colgate Toothpaste 200g,Personal care,-2,110
+INV-00738,25/02/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00738,25/02/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00739,25/02/2026,Surf Excel 1kg,Household,2,130
+INV-00739,25/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00739,25/02/2026,Amul Butter 500g,Dairy,5,285
+INV-00739,25/02/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00740,25/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00740,25/02/2026,Amul Milk 1L,Dairy,3,68
+INV-00740,25/02/2026,Sugar 1kg,Grocery,6,46
+INV-00741,25/02/2026,Surf Excel 1kg,Household,6,130
+INV-00741,25/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00735,25/02/2026,Sugar 1kg,Grocery,1,46
+INV-00742,25/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00742,25/02/2026,Ghee 500ml,Grocery,3,340
+INV-00743,25/02/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00743,25/02/2026,Parle-G 10-pack,Snacks,4,100
+INV-00743,25/02/2026,Haldi Powder 200g,Spices,1,60
+INV-00743,25/02/2026,Onion 1kg,Vegetables,4,35
+INV-00744,25/02/2026,Tomato 1kg,Vegetables,5,40
+INV-00745,25/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00746,26/02/2026,Surf Excel 1kg,Household,4,130
+INV-00747,26/02/2026,Tea Powder 250g,Beverages,2,130
+INV-00747,26/02/2026,Toor Dal 1kg,Grocery,2,165
+INV-00747,26/02/2026,Sugar 1kg,Grocery,3,46
+INV-00748,26/02/2026,Onion 1kg,Vegetables,6,35
+INV-00748,26/02/2026,Coffee 100g,Beverages,2,215
+INV-00748,26/02/2026,Sugar 1kg,Grocery,1,46
+INV-00748,26/02/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-00749,26/02/2026,Tomato 1kg,Vegetables,6,40
+INV-00749,26/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00749,26/02/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00750,26/02/2026,Haldi Powder 200g,Spices,5,60
+INV-00750,26/02/2026,Mustard Oil 1L,Grocery,2,160
+INV-00750,26/02/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00750,26/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00751,26/02/2026,Potato 1kg,Vegetables,6,30
+INV-00751,26/02/2026,Tea Powder 250g,Beverages,4,130
+INV-00752,26/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00752,26/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00752,26/02/2026,Britannia Bread,Bakery,2,45
+INV-00752,26/02/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00753,26/02/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00753,26/02/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00753,26/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00754,26/02/2026,Tomato 1kg,Vegetables,6,40
+INV-00755,26/02/2026,Ghee 500ml,Grocery,3,340
+INV-00755,26/02/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00756,26/02/2026,Tata Salt 1kg,Grocery,5,28
+INV-00756,26/02/2026,Britannia Bread,Bakery,5,45
+INV-00757,26/02/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00757,26/02/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00757,26/02/2026,Toor Dal 1kg,Grocery,4,165
+INV-00758,26/02/2026,Tea Powder 250g,Beverages,3,130
+INV-00758,26/02/2026,Surf Excel 1kg,Household,4,130
+INV-00758,26/02/2026,Sugar 1kg,Grocery,3,46
+INV-00759,27/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00759,27/02/2026,Britannia Bread,Bakery,2,45
+INV-00760,27/02/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00760,27/02/2026,Sugar 1kg,Grocery,6,46
+INV-00761,27/02/2026,Onion 1kg,Vegetables,5,35
+INV-00762,27/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00762,27/02/2026,Parle-G 10-pack,Snacks,6,100
+INV-00763,27/02/2026,Britannia Bread,Bakery,6,45
+INV-00758,26/02/2026,Surf Excel 1kg,Household,4,130
+INV-00764,27/02/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00758,26/02/2026,Sugar 1kg,Grocery,3,46
+INV-00764,27/02/2026,Eggs Dozen,Dairy,5,84
+INV-00764,27/02/2026,Potato 1kg,Vegetables,1,30
+INV-00765,27/02/2026,Tomato 1kg,Vegetables,1,40
+INV-00766,27/02/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00767,27/02/2026,Coffee 100g,Beverages,3,215
+INV-00767,27/02/2026,Britannia Bread,Bakery,4,45
+INV-00767,27/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00767,27/02/2026,Eggs Dozen,Dairy,2,84
+INV-00768,27/02/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00752,26/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00768,27/02/2026,Surf Excel 1kg,Household,1,130
+INV-00769,27/02/2026,Tea Powder 250g,Beverages,6,130
+INV-00769,27/02/2026,Surf Excel 1kg,Household,5,130
+INV-00769,27/02/2026,Tata Salt 1kg,Grocery,3,28
+INV-00770,27/02/2026,Tea Powder 250g,Beverages,5,130
+INV-00770,27/02/2026,Tata Salt 1kg,Grocery,6,28
+INV-00771,27/02/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00772,27/02/2026,Amul Milk 1L,Dairy,2,68
+INV-00773,27/02/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00773,27/02/2026,Haldi Powder 200g,Spices,2,60
+INV-00774,28/02/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00774,28/02/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00774,28/02/2026,Toor Dal 1kg,Grocery,6,165
+INV-00767,27/02/2026,Eggs Dozen,Dairy,2,84
+INV-00774,28/02/2026,Eggs Dozen,Dairy,4,84
+INV-00775,28/02/2026,Ghee 500ml,Grocery,1,340
+INV-00775,28/02/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00775,28/02/2026,Surf Excel 1kg,Household,5,130
+INV-00776,28/02/2026,Sugar 1kg,Grocery,1,46
+INV-00776,28/02/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00776,28/02/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00767,27/02/2026,Coffee 100g,Beverages,3,215
+INV-00776,28/02/2026,Amul Butter 500g,Dairy,1,285
+INV-00777,28/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00777,28/02/2026,Ghee 500ml,Grocery,3,340
+INV-00777,28/02/2026,Coffee 100g,Beverages,4,215
+INV-00778,28/02/2026,Tata Salt 1kg,Grocery,2,28
+INV-00779,28/02/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00780,28/02/2026,Tea Powder 250g,Beverages,1,130
+INV-00780,28/02/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00780,28/02/2026,Tata Salt 1kg,Grocery,1,28
+INV-00781,28/02/2026,Surf Excel 1kg,Household,2,130
+INV-00781,28/02/2026,Tomato 1kg,Vegetables,3,40
+INV-00782,28/02/2026,Coffee 100g,Beverages,6,215
+INV-00782,28/02/2026,Potato 1kg,Vegetables,1,₹30
+INV-00782,28/02/2026,Haldi Powder 200g,Spices,3,60
+INV-00783,28/02/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-00783,28/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00783,28/02/2026,Britannia Bread,Bakery,3,45
+INV-00784,28/02/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00784,28/02/2026,Amul Milk 1L,Dairy,1,68
+INV-00784,28/02/2026,Tea Powder 250g,Beverages,2,₹130
+INV-00784,28/02/2026,Tomato 1kg,Vegetables,6,40
+INV-00785,28/02/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00786,28/02/2026,Coffee 100g,Beverages,3,215
+INV-00786,28/02/2026,Onion 1kg,Vegetables,2,35
+INV-00786,28/02/2026,Amul Milk 1L,Dairy,5,68
+INV-00786,28/02/2026,Surf Excel 1kg,Household,4,130
+INV-00786,28/02/2026,Coffee 100g,Beverages,3,215
+INV-00787,28/02/2026,Surf Excel 1kg,Household,6,130
+INV-00788,28/02/2026,Amul Milk 1L,Dairy,4,68
+INV-00788,28/02/2026,Tata Salt 1kg,Grocery,4,28
+INV-00789,01/03/2026,Haldi Powder 200g,Spices,6,60
+INV-00790,01/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00790,01/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00790,01/03/2026,Surf Excel 1kg,Household,5,130
+INV-00791,15/08/2099,Surf Excel 1kg,Household,5,130
+INV-00791,01/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00792,01/03/2026,Tea Powder 250g,Beverages,6,130
+INV-00793,01/03/2026,Amul Milk 1L,Dairy,6,68
+INV-00793,01/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-00794,01/03/2026,Sugar 1kg,Grocery,1,46
+INV-00794,01/03/2026,Eggs Dozen,Dairy,6,84
+INV-00794,01/03/2026,Potato 1kg,Vegetables,2,30
+INV-00794,01/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-00795,01/03/2026,Amul Milk 1L,Dairy,4,68
+INV-00795,01/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00795,01/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00795,01/03/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00796,01/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-00796,01/03/2026,Amul Butter 500g,Dairy,6,285
+INV-00796,01/03/2026,Ghee 500ml,Grocery,4,340
+INV-00797,01/03/2026,Ghee 500ml,Grocery,4,340
+INV-00797,01/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00797,01/03/2026,Coffee 100g,Beverages,4,215
+INV-00797,01/03/2026,Onion 1kg,Vegetables,4,35
+INV-00798,01/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00798,01/03/2026,Amul Milk 1L,Dairy,1,68
+INV-00798,01/03/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00799,01/03/2026,Tea Powder 250g,Beverages,1,130
+INV-00799,01/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-00799,01/03/2026,Eggs Dozen,Dairy,5,84
+INV-00799,01/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00800,01/03/2026,Amul Butter 500g,Dairy,6,285
+INV-00800,01/03/2026,Eggs Dozen,Dairy,6,84
+INV-00800,01/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00801,01/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-00801,01/03/2026,Toor Dal 1kg,Grocery,3,165
+INV-00801,01/03/2026,Ghee 500ml,Grocery,5,340
+INV-00802,02/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00802,02/03/2026,Surf Excel 1kg,Household,1,130
+INV-00802,02/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-00802,02/03/2026,Coffee 100g,Beverages,2,215
+INV-00803,02/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00804,02/03/2026,Eggs Dozen,Dairy,6,84
+INV-00804,02/03/2026,Amul Butter 500g,Dairy,1,285
+INV-00804,02/03/2026,Parle-G 10-pack,Snacks,1,100
+INV-00805,02/03/2026,Amul Milk 1L,Dairy,6,68
+INV-00805,02/03/2026,Sugar 1kg,Grocery,6,46
+INV-00806,02/03/2026,Tata Salt 1kg,Grocery,2,28
+INV-00806,02/03/2026,Haldi Powder 200g,Spices,1,60
+INV-00806,02/03/2026,Potato 1kg,Vegetables,4,30
+INV-00806,02/03/2026,Mustard Oil 1L,Grocery,2,160
+INV-00807,02/03/2026,Mustard Oil 1L,Grocery,4,--
+INV-00807,02/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00807,02/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00807,02/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00808,02/03/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00809,02/03/2026,Surf Excel 1kg,Household,4,130
+INV-00809,02/03/2026,Onion 1kg,Vegetables,1,35
+INV-00809,02/03/2026,Amul Butter 500g,Dairy,5,285
+INV-00809,02/03/2026,Sugar 1kg,Grocery,6,46
+INV-00810,02/03/2026,Eggs Dozen,Dairy,4,84
+INV-00811,02/03/2026,Amul Butter 500g,Dairy,5,285
+INV-00811,02/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00811,02/03/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00811,02/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00812,02/03/2026,Britannia Bread,Bakery,6,45
+INV-00813,02/03/2026,Amul Butter 500g,Dairy,5,₹285
+INV-00813,02/03/2026,Britannia Bread,Bakery,6,45
+INV-00813,02/03/2026,Tea Powder 250g,Beverages,2,130
+INV-00814,02/03/2026,Britannia Bread,Bakery,4,45
+INV-00814,02/03/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00814,02/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00815,02/03/2026,Potato 1kg,Vegetables,3,30
+INV-00815,02/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00815,02/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00815,02/03/2026,Amul Butter 500g,Dairy,3,285
+INV-00816,02/03/2026,Mustard Oil 1L,Grocery,6,160
+INV-00816,02/03/2026,Potato 1kg,Vegetables,3,30
+INV-00817,03/03/2026,Surf Excel 1kg,Household,6,130
+INV-00817,03/03/2026,Sugar 1kg,Grocery,2,46
+INV-00817,03/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00818,03/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00818,03/03/2026,Tata Salt 1kg,Grocery,5,28
+INV-00818,03/03/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00819,03/03/2026,Surf Excel 1kg,Household,4,130
+INV-00819,03/03/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00819,03/03/2026,Eggs Dozen,Dairy,5,84
+INV-00819,03/03/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00820,03/03/2026,Britannia Bread,Bakery,2,45
+INV-00821,03/03/2026,Surf Excel 1kg,Household,1,130
+INV-00822,03/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00822,03/03/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00823,03/03/2026,Sugar 1kg,Grocery,3,46
+INV-00823,03/03/2026,Toor Dal 1kg,Grocery,2,165
+INV-00823,03/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00824,03/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-00825,03/03/2026,Potato 1kg,Vegetables,6,30
+INV-00826,03/03/2026,,Personal care,5,110
+INV-00826,03/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00827,03/03/2026,Amul Butter 500g,Dairy,3,285
+INV-00827,03/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00828,03/03/2026,Britannia Bread,Bakery,4,45
+INV-00829,03/03/2026,Surf Excel 1kg,Household,1,130
+INV-00829,03/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00829,03/03/2026,Eggs Dozen,Dairy,3,84
+INV-00829,03/03/2026,Toor Dal 1kg,Grocery,2,165
+INV-00830,03/03/2026,Ghee 500ml,Grocery,5,340
+INV-00830,03/03/2026,Tomato 1kg,Vegetables,5,40
+INV-00830,03/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00830,03/03/2026,Parle-G 10-pack,Snacks,5,100
+INV-00831,04/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00831,04/03/2026,Coffee 100g,Beverages,6,215
+INV-00832,04/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00833,04/03/2026,Britannia Bread,Bakery,1,45
+INV-00834,04/03/2026,Haldi Powder 200g,Spices,5,60
+INV-00834,04/03/2026,Eggs Dozen,Dairy,3,84
+INV-00834,04/03/2026,Sugar 1kg,Grocery,1,46
+INV-00834,04/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00835,04/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00835,04/03/2026,Sugar 1kg,Grocery,1,46
+INV-00835,04/03/2026,Toor Dal 1kg,Grocery,6,165
+INV-00835,04/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00831,04/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00836,04/03/2026,Amul Milk 1L,Dairy,3,68
+INV-00836,04/03/2026,Onion 1kg,Vegetables,1,35
+INV-00836,04/03/2026,Eggs Dozen,Dairy,6,84
+INV-00837,04/03/2026,Amul Butter 500g,Dairy,5,285
+INV-00837,04/03/2026,Ghee 500ml,Grocery,1,340
+INV-00837,04/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00838,04/03/2026,Tea Powder 250g,Beverages,5,130
+INV-00838,04/03/2026,Eggs Dozen,Dairy,4,84
+INV-00839,04/03/2026,Parle-G 10-pack,Snacks,2,100
+INV-00840,04/03/2026,Surf Excel 1kg,Household,3,130
+INV-00840,04/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00841,05/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00841,05/03/2026,Potato 1kg,Vegetables,4,30
+INV-00842,05/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00843,05/03/2026,Coffee 100g,Beverages,5,215
+INV-00843,05/03/2026,Ghee 500ml,Grocery,5,340
+INV-00843,05/03/2026,Tomato 1kg,Vegetables,2,40
+INV-00844,05/03/2026,Surf Excel 1kg,Household,3,130
+INV-00845,05/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00845,05/03/2026,Britannia Bread,Bakery,3,45
+INV-00845,05/03/2026,Haldi Powder 200g,Spices,1,60
+INV-00845,05/03/2026,Eggs Dozen,Dairy,5,84
+INV-00846,05/03/2026,Amul Butter 500g,Dairy,1,285
+INV-00846,05/03/2026,Coffee 100g,Beverages,3,215
+INV-00846,05/03/2026,Amul Milk 1L,Dairy,6,68
+INV-00847,05/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00847,05/03/2026,Amul Butter 500g,Dairy,1,285
+INV-00838,04/03/2026,Tea Powder 250g,Beverages,5,130
+INV-00848,05/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00848,05/03/2026,Eggs Dozen,Dairy,1,84
+INV-00849,05/03/2026,Mustard Oil 1L,Grocery,6,160
+INV-00850,05/03/2026,Surf Excel 1kg,Household,1,130
+INV-00850,05/03/2026,Tea Powder 250g,Beverages,2,130
+INV-00851,05/03/2026,Tomato 1kg,Vegetables,2,40
+INV-00851,05/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00851,05/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00851,05/03/2026,Surf Excel 1kg,Household,6,130
+INV-00852,06/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00853,06/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00854,06/03/2026,Onion 1kg,Vegetables,2,35
+INV-00855,06/03/2026,Tea Powder 250g,Beverages,6,130
+INV-00855,06/03/2026,Britannia Bread,Bakery,4,45
+INV-00855,06/03/2026,Coffee 100g,Beverages,4,215
+INV-00856,06/03/2026,Basmati Rice 5kg,Grocery,1,540
+INV-00856,06/03/2026,Britannia Bread,Bakery,5,45
+INV-00856,06/03/2026,Surf Excel 1kg,Household,1,130
+INV-00851,05/03/2026,Tomato 1kg,Vegetables,2,40
+INV-00857,06/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00858,06/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00859,06/03/2026,Amul Butter 500g,Dairy,6,285
+INV-00859,06/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-00859,06/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00860,06/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00861,06/03/2026,Britannia Bread,Bakery,2,45
+INV-00861,06/03/2026,Surf Excel 1kg,Household,5,130
+INV-00861,06/03/2026,Basmati Rice 5kg,Grocery,2,540
+INV-00861,06/03/2026,Amul Milk 1L,Dairy,2,68
+INV-00862,06/03/2026,Eggs Dozen,Dairy,3,84
+INV-00857,06/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00862,06/03/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00862,06/03/2026,Tomato 1kg,Vegetables,6,40
+INV-00862,06/03/2026,Sugar 1kg,Grocery,6,46
+INV-00863,07/03/2026,Eggs Dozen,Dairy,5,84
+INV-00864,07/03/2026,Tata Salt 1kg,Grocery,1,28
+INV-00864,07/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-00865,07/03/2026,Eggs Dozen,Dairy,6,84
+INV-00865,07/03/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00865,07/03/2026,Red Chilli Powder 200g,Spices,6,90
+INV-00865,07/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-00866,07/03/2026,Tea Powder 250g,Beverages,5,130
+INV-00866,07/03/2026,Tomato 1kg,Vegetables,2,40
+INV-00867,07/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00867,07/03/2026,Ghee 500ml,Grocery,3,340
+INV-00868,07/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00868,07/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00869,07/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00870,07/03/2026,Tomato 1kg,Vegetables,6,40
+INV-00870,07/03/2026,Eggs Dozen,Dairy,1,84
+INV-00870,07/03/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00870,07/03/2026,Red Chilli Powder 200g,Spices,1,90
+INV-00871,07/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00871,07/03/2026,Onion 1kg,Vegetables,3,35
+INV-00872,07/03/2026,Sugar 1kg,Grocery,2,46
+INV-00872,07/03/2026,Surf Excel 1kg,Household,1,130
+INV-00872,07/03/2026,Tomato 1kg,Vegetables,3,40
+INV-00873,07/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-00874,07/03/2026,Coffee 100g,Beverages,3,215
+INV-00874,07/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00874,07/03/2026,Potato 1kg,Vegetables,5,30
+INV-00874,07/03/2026,Surf Excel 1kg,Household,2,130
+INV-00875,07/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-00875,07/03/2026,Tea Powder 250g,Beverages,3,130
+INV-00875,07/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00876,07/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-00876,07/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00877,07/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-00877,07/03/2026,Sugar 1kg,Grocery,3,46
+INV-00877,07/03/2026,Surf Excel 1kg,Household,4,130
+INV-00872,07/03/2026,Surf Excel 1kg,Household,1,130
+INV-00878,08/03/2026,Parle-G 10-pack,Snacks,5,100
+INV-00878,08/03/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-00878,08/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00878,08/03/2026,Amul Milk 1L,Dairy,6,68
+INV-00879,08/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00880,08/03/2026,Haldi Powder 200g,Spices,6,60
+INV-00880,08/03/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-00881,08/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00882,08/03/2026,Onion 1kg,Vegetables,5,35
+INV-00883,08/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00883,08/03/2026,Onion 1kg,Vegetables,3,35
+INV-00883,08/03/2026,Mustard Oil 1L,Grocery,5,160
+INV-00883,08/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-00884,08/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00884,08/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00884,08/03/2026,Sugar 1kg,Grocery,5,46
+INV-00884,08/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-00878,08/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00885,08/03/2026,Sugar 1kg,Grocery,5,46
+INV-00885,08/03/2026,Coffee 100g,Beverages,1,215
+INV-00885,08/03/2026,Amul Butter 500g,Dairy,4,285
+INV-00886,08/03/2026,Amul Butter 500g,Dairy,2,285
+INV-00886,08/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00886,08/03/2026,Surf Excel 1kg,Household,6,130
+INV-00887,08/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00887,08/03/2026,Amul Butter 500g,Dairy,4,285
+INV-00888,08/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00888,08/03/2026,Onion 1kg,Vegetables,6,35
+INV-00889,08/03/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00889,08/03/2026,Amul Milk 1L,Dairy,1,68
+INV-00890,08/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00890,08/03/2026,Amul Milk 1L,Dairy,1,68
+INV-00891,08/03/2026,Parle-G 10-pack,Snacks,6,₹100
+INV-00891,08/03/2026,Ghee 500ml,Grocery,2,340
+INV-00891,08/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-00892,08/03/2026,Britannia Bread,Bakery,1,45
+INV-00892,08/03/2026,Amul Milk 1L,Dairy,1,68
+INV-00892,08/03/2026,Coffee 100g,Beverages,6,215
+INV-00893,08/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00893,08/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00893,08/03/2026,Amul Butter 500g,Dairy,6,285
+INV-00894,09/03/2026,Britannia Bread,Bakery,4,45
+INV-00894,09/03/2026,Tomato 1kg,Vegetables,3,40
+INV-00895,09/03/2026,Amul Butter 500g,Dairy,3,285
+INV-00896,09/03/2026,Ghee 500ml,Grocery,3,340
+INV-00896,09/03/2026,Amul Butter 500g,Dairy,4,285
+INV-00896,09/03/2026,Britannia Bread,Bakery,4,45
+INV-00896,09/03/2026,Parle-G 10-pack,Snacks,5,100
+INV-00897,09/03/2026,Amul Butter 500g,Dairy,2,285
+INV-00898,09/03/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00898,09/03/2026,Ghee 500ml,Grocery,3,340
+INV-00898,09/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00898,09/03/2026,Amul Butter 500g,Dairy,2,285
+INV-00899,09/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00899,09/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-00900,09/03/2026,Surf Excel 1kg,Household,2,130
+INV-00901,09/03/2026,,Snacks,6,168
+INV-00901,09/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00901,09/03/2026,Tata Salt 1kg,Grocery,4,28
+INV-00901,09/03/2026,Amul Milk 1L,Dairy,2,68
+INV-00902,09/03/2026,Tomato 1kg,Vegetables,1,40
+INV-00902,09/03/2026,Tea Powder 250g,Beverages,2,130
+INV-00903,09/03/2026,Sugar 1kg,Grocery,5,46
+INV-00904,09/03/2026,Sugar 1kg,Grocery,5,46
+INV-00904,09/03/2026,Tomato 1kg,Vegetables,1,40
+INV-00905,10/03/2026,Toor Dal 1kg,Grocery,3,165
+INV-00905,10/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00906,10/03/2026,Potato 1kg,Vegetables,6,30
+INV-00906,10/03/2026,Onion 1kg,Vegetables,6,35
+INV-00906,10/03/2026,Tomato 1kg,Vegetables,6,40
+INV-00906,N/A,Basmati Rice 5kg,Grocery,3,540
+INV-00907,10/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00908,10/03/2026,Amul Milk 1L,Dairy,5,68
+INV-00908,10/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00908,10/03/2026,Ghee 500ml,Grocery,5,340
+INV-00908,10/03/2026,Tea Powder 250g,Beverages,2,130
+INV-00909,10/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00909,10/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00909,10/03/2026,Surf Excel 1kg,Household,5,130
+INV-00910,10/03/2026,Ghee 500ml,Grocery,4,340
+INV-00911,10/03/2026,Sugar 1kg,Grocery,5,46
+INV-00911,10/03/2026,Tata Salt 1kg,Grocery,5,28
+INV-00911,10/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00911,10/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00912,10/03/2026,Potato 1kg,Vegetables,2,30
+INV-00912,10/03/2026,Tata Salt 1kg,Grocery,4,28
+INV-00913,10/03/2026,Eggs Dozen,Dairy,5,84
+INV-00914,10/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00915,10/03/2026,Potato 1kg,Vegetables,1,30
+INV-00915,10/03/2026,Eggs Dozen,Dairy,6,84
+INV-00916,10/03/2026,Amul Butter 500g,Dairy,6,285
+INV-00916,10/03/2026,Tea Powder 250g,Beverages,5,130
+INV-00916,10/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-00916,10/03/2026,Toor Dal 1kg,Grocery,2,165
+INV-00917,10/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00917,10/03/2026,Britannia Bread,Bakery,6,45
+INV-00917,10/03/2026,Parle-G 10-pack,Snacks,5,100
+INV-00917,10/03/2026,Onion 1kg,Vegetables,1,35
+INV-00918,11/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00918,11/03/2026,Amul Milk 1L,Dairy,1,68
+INV-00919,11/03/2026,Potato 1kg,Vegetables,3,30
+INV-00919,11/03/2026,Eggs Dozen,Dairy,2,84
+INV-00919,11/03/2026,Tea Powder 250g,Beverages,1,130
+INV-00920,11/03/2026,Onion 1kg,Vegetables,5,35
+INV-00921,11/03/2026,Amul Butter 500g,Dairy,1,285
+INV-00922,11/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00922,11/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-00922,11/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00922,11/03/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-00923,11/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00923,11/03/2026,Onion 1kg,Vegetables,5,35
+INV-00923,11/03/2026,Haldi Powder 200g,Spices,3,60
+INV-00923,11/03/2026,Eggs Dozen,Dairy,5,84
+INV-00920,11/03/2026,Onion 1kg,Vegetables,5,35
+INV-00924,11/03/2026,Surf Excel 1kg,Household,2,130
+INV-00924,11/03/2026,Britannia Bread,Bakery,4,45
+INV-00924,11/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00925,11/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00925,11/03/2026,Parle-G 10-pack,Snacks,3,100
+INV-00925,11/03/2026,Eggs Dozen,Dairy,5,84
+INV-00925,11/03/2026,Amul Milk 1L,Dairy,3,68
+INV-00926,11/03/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-00926,11/03/2026,Sugar 1kg,Grocery,2,46
+INV-00926,11/03/2026,Surf Excel 1kg,Household,4,₹130
+INV-00926,11/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-00927,11/03/2026,Tata Salt 1kg,Grocery,5,28
+INV-00927,11/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00928,11/03/2026,Eggs Dozen,Dairy,6,84
+INV-00928,11/03/2026,Potato 1kg,Vegetables,6,30
+INV-00928,11/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-00929,11/03/2026,Britannia Bread,Bakery,1,45
+INV-00934,12/03/2026,Mustard Oil 1L,Grocery,2,160
+INV-00929,11/03/2026,Tomato 1kg,Vegetables,1,40
+INV-00930,12/03/2026,Amul Milk 1L,Dairy,4,68
+INV-00930,12/03/2026,Potato 1kg,Vegetables,1,30
+INV-00931,12/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00932,12/03/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00932,12/03/2026,Potato 1kg,Vegetables,4,30
+INV-00932,12/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-00933,12/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00933,12/03/2026,Potato 1kg,Vegetables,6,30
+INV-00933,12/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-00934,12/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00934,12/03/2026,Mustard Oil 1L,Grocery,2,160
+INV-00934,12/03/2026,Surf Excel 1kg,Household,1,130
+INV-00934,12/03/2026,Amul Butter 500g,Dairy,5,285
+INV-00942,12/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00935,12/03/2026,Potato 1kg,Vegetables,6,30
+INV-00935,12/03/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00936,12/03/2026,Ghee 500ml,Grocery,2,340
+INV-00936,12/03/2026,Tomato 1kg,Vegetables,1,40
+INV-00936,12/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-00937,12/03/2026,Parle-G 10-pack,Snacks,2,100
+INV-00937,12/03/2026,Surf Excel 1kg,Household,5,130
+INV-00937,12/03/2026,Britannia Bread,Bakery,1,45
+INV-00937,12/03/2026,Onion 1kg,Vegetables,6,35
+INV-00938,12/03/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00939,12/03/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-00939,12/03/2026,Eggs Dozen,Dairy,3,₹84
+INV-00939,12/03/2026,Onion 1kg,Vegetables,3,35
+INV-00940,12/03/2026,Potato 1kg,Vegetables,4,30
+INV-00940,12/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00935,12/03/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-00941,12/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00942,12/03/2026,Amul Butter 500g,Dairy,5,285
+INV-00942,12/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-00942,12/03/2026,Eggs Dozen,Dairy,3,--
+INV-00942,12/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00943,12/03/2026,Eggs Dozen,Dairy,6,84
+INV-00943,12/03/2026,Onion 1kg,Vegetables,4,35
+INV-00943,12/03/2026,Haldi Powder 200g,Spices,4,60
+INV-00944,12/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00944,12/03/2026,Ghee 500ml,Grocery,4,340
+INV-00944,12/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00944,12/03/2026,Coffee 100g,Beverages,1,215
+INV-00945,13/03/2026,Haldi Powder 200g,Spices,1,₹60
+INV-00946,13/03/2026,Tomato 1kg,Vegetables,2,40
+INV-00946,13/03/2026,Ghee 500ml,Grocery,3,340
+INV-00946,13/03/2026,Surf Excel 1kg,Household,4,130
+INV-00946,13/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00947,13/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-00948,13/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-00948,13/03/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00949,13/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00949,13/03/2026,Eggs Dozen,Dairy,3,84
+INV-00949,13/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00950,13/03/2026,Onion 1kg,Vegetables,2,35
+INV-00944,12/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00950,13/03/2026,Haldi Powder 200g,Spices,6,60
+INV-00951,13/03/2026,Amul Milk 1L,Dairy,2,68
+INV-00951,13/03/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-00952,13/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00952,13/03/2026,Mustard Oil 1L,Grocery,2,160
+INV-00953,13/03/2026,Potato 1kg,Vegetables,2,30
+INV-00953,13/03/2026,Parle-G 10-pack,Snacks,1,100
+INV-00954,13/03/2026,Sunflower Oil 1L,Grocery,6,145
+INV-00955,13/03/2026,Potato 1kg,Vegetables,1,30
+INV-00955,13/03/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00955,13/03/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00955,13/03/2026,Eggs Dozen,Dairy,5,84
+INV-00956,13/03/2026,Amul Milk 1L,Dairy,4,68
+INV-00956,13/03/2026,Onion 1kg,Vegetables,2,35
+INV-00956,13/03/2026,Haldi Powder 200g,Spices,5,60
+INV-00957,14/03/2026,Ghee 500ml,Grocery,1,340
+INV-00957,14/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-00957,14/03/2026,Onion 1kg,Vegetables,4,35
+INV-00957,14/03/2026,Sugar 1kg,Grocery,4,46
+INV-00958,14/03/2026,Amul Butter 500g,Dairy,3,285
+INV-00959,14/03/2026,Surf Excel 1kg,Household,1,130
+INV-00959,14/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-00959,14/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-00959,14/03/2026,Coffee 100g,Beverages,4,215
+INV-00960,14/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-00960,14/03/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00960,14/03/2026,Surf Excel 1kg,Household,5,130
+INV-00961,14/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-00962,14/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00962,14/03/2026,Eggs Dozen,Dairy,3,84
+INV-00962,14/03/2026,Haldi Powder 200g,Spices,4,60
+INV-00963,14/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-00963,14/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00963,14/03/2026,Amul Milk 1L,Dairy,4,68
+INV-00964,14/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-00964,14/03/2026,Britannia Bread,Bakery,2,45
+INV-00964,14/03/2026,Haldi Powder 200g,Spices,5,60
+INV-00965,14/03/2026,Onion 1kg,Vegetables,2,35
+INV-00965,14/03/2026,Surf Excel 1kg,Household,1,130
+INV-00966,14/03/2026,Ghee 500ml,Grocery,4,340
+INV-00966,14/03/2026,Eggs Dozen,Dairy,2,84
+INV-00966,14/03/2026,Tea Powder 250g,Beverages,2,130
+INV-00967,14/03/2026,Amul Milk 1L,Dairy,2,68
+INV-00967,14/03/2026,Basmati Rice 5kg,Grocery,4,540
+INV-00968,14/03/2026,Sugar 1kg,Grocery,6,46
+INV-00968,14/03/2026,Tomato 1kg,Vegetables,3,40
+INV-00968,14/03/2026,Amul Butter 500g,Dairy,4,285
+INV-00968,14/03/2026,Eggs Dozen,Dairy,3,84
+INV-00974,15/03/2026,Tomato 1kg,Vegetables,5,40
+INV-00969,14/03/2026,Eggs Dozen,Dairy,4,84
+INV-00969,14/03/2026,Onion 1kg,Vegetables,1,35
+INV-00969,14/03/2026,Toor Dal 1kg,Grocery,6,165
+INV-00970,14/03/2026,Toor Dal 1kg,Grocery,3,165
+INV-00970,14/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00971,14/03/2026,Coffee 100g,Beverages,6,215
+INV-00972,15/03/2026,Parle-G 10-pack,Snacks,3,100
+INV-00972,15/03/2026,Eggs Dozen,Dairy,1,84
+INV-00972,15/03/2026,Haldi Powder 200g,Spices,4,60
+INV-00973,15/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-00974,15/03/2026,Onion 1kg,Vegetables,6,35
+INV-00974,15/03/2026,Tomato 1kg,Vegetables,5,40
+INV-00975,15/03/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-00975,15/03/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00976,15/03/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-00976,15/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-00976,15/03/2026,Coffee 100g,Beverages,3,215
+INV-00976,15/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00977,15/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00977,15/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00978,15/03/2026,Sunflower Oil 1L,Grocery,3,145
+INV-00978,15/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00978,15/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-00978,15/03/2026,Ghee 500ml,Grocery,3,340
+INV-00979,15/03/2026,Potato 1kg,Vegetables,3,30
+INV-00979,15/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00979,15/03/2026,Britannia Bread,Bakery,3,45
+INV-00980,15/03/2026,Tea Powder 250g,Beverages,6,130
+INV-00980,15/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-00980,15/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-00980,15/03/2026,Sugar 1kg,Grocery,3,46
+INV-00981,15/03/2026,Mustard Oil 1L,Grocery,2,160
+INV-00982,15/03/2026,Tata Salt 1kg,Grocery,1,28
+INV-00982,15/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-00982,15/03/2026,Amul Milk 1L,Dairy,4,68
+INV-00982,15/03/2026,Eggs Dozen,Dairy,5,84
+INV-00983,15/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-00984,15/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-00984,15/03/2026,Tomato 1kg,Vegetables,3,40
+INV-00985,15/03/2026,Ghee 500ml,Grocery,-5,340
+INV-00985,15/03/2026,Colgate Toothpaste 200g,Personal care,4,free
+INV-00986,15/03/2026,Sugar 1kg,Grocery,2,46
+INV-00986,15/03/2026,Amul Butter 500g,Dairy,1,285
+INV-00987,16/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-00987,16/03/2026,Amul Milk 1L,Dairy,3,68
+INV-00987,16/03/2026,Coffee 100g,Beverages,5,215
+INV-00988,16/03/2026,Sugar 1kg,Grocery,5,46
+INV-00988,16/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-00988,16/03/2026,Eggs Dozen,Dairy,4,84
+INV-00988,16/03/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-00989,16/03/2026,Amul Butter 500g,Dairy,3,285
+INV-00989,16/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00989,16/03/2026,Eggs Dozen,Dairy,5,84
+INV-00989,16/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-00990,16/03/2026,Coffee 100g,Beverages,3,215
+INV-00991,16/03/2026,Tea Powder 250g,Beverages,3,130
+INV-00991,16/03/2026,Haldi Powder 200g,Spices,1,60
+INV-00991,16/03/2026,Sugar 1kg,Grocery,1,46
+INV-00992,16/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-00992,16/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00993,16/03/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-00994,16/03/2026,Red Chilli Powder 200g,Spices,3,90
+INV-00994,16/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00994,16/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-00994,16/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-00994,16/03/2026,Tea Powder 250g,Beverages,1,130
+INV-00995,16/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-00995,16/03/2026,Tea Powder 250g,Beverages,4,130
+INV-00995,16/03/2026,Eggs Dozen,Dairy,2,84
+INV-00996,17/03/2026,Britannia Bread,Bakery,4,45
+INV-00996,17/03/2026,Ghee 500ml,Grocery,6,340
+INV-00996,17/03/2026,Haldi Powder 200g,Spices,2,60
+INV-00996,17/03/2026,Sunflower Oil 1L,Grocery,5,145
+INV-00997,17/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-00997,17/03/2026,Tomato 1kg,Vegetables,3,40
+INV-00997,17/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-00998,17/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-00998,17/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-00999,17/03/2026,Tomato 1kg,Vegetables,4,40
+INV-00998,17/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-01000,17/03/2026,Haldi Powder 200g,Spices,2,60
+INV-01000,17/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-01017,18/03/2026,Sugar 1kg,Grocery,2,46
+INV-01000,17/03/2026,Potato 1kg,Vegetables,1,30
+INV-01000,17/03/2026,Amul Milk 1L,Dairy,2,68
+INV-01001,17/03/2026,Eggs Dozen,Dairy,1,84
+INV-01002,17/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-01002,17/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-01003,17/03/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-01003,17/03/2026,Basmati Rice 5kg,Grocery,1,540
+INV-01003,17/03/2026,Ghee 500ml,Grocery,4,340
+INV-01003,17/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-01004,17/03/2026,Tea Powder 250g,Beverages,3,130
+INV-01004,17/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01004,17/03/2026,Amul Milk 1L,Dairy,6,68
+INV-01005,17/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-01006,18/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01006,18/03/2026,Haldi Powder 200g,Spices,1,60
+INV-01007,18/03/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-01007,18/03/2026,Mustard Oil 1L,Grocery,1,160
+INV-01007,18/03/2026,Haldi Powder 200g,Spices,6,60
+INV-01007,18/03/2026,Britannia Bread,Bakery,2,45
+INV-01008,18/03/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-01008,18/03/2026,Coffee 100g,Beverages,2,215
+INV-01008,18/03/2026,Ghee 500ml,Grocery,4,340
+INV-01008,18/03/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-01009,18/03/2026,Amul Butter 500g,Dairy,6,285
+INV-01010,18/03/2026,Amul Milk 1L,Dairy,6,68
+INV-01010,18/03/2026,Britannia Bread,Bakery,3,45
+INV-01011,18/03/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-01011,18/03/2026,Tomato 1kg,Vegetables,6,40
+INV-01011,18/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-01012,18/03/2026,Haldi Powder 200g,Spices,4,60
+INV-01013,18/03/2026,Mustard Oil 1L,Grocery,6,160
+INV-01013,18/03/2026,Parle-G 10-pack,Snacks,2,100
+INV-01013,18/03/2026,Toor Dal 1kg,Grocery,1,165
+INV-01014,18/03/2026,Tomato 1kg,Vegetables,3,40
+INV-01014,18/03/2026,Tea Powder 250g,Beverages,1,130
+INV-01015,18/03/2026,Haldi Powder 200g,Spices,1,60
+INV-01015,18/03/2026,Onion 1kg,Vegetables,0,35
+INV-01016,18/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-01016,18/03/2026,Toor Dal 1kg,Grocery,6,165
+INV-01017,18/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-01017,18/03/2026,Potato 1kg,Vegetables,2,30
+INV-01024,19/03/2026,Eggs Dozen,Dairy,4,84
+INV-01017,18/03/2026,Sugar 1kg,Grocery,2,46
+INV-01017,18/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-01018,18/03/2026,Surf Excel 1kg,Household,5,130
+INV-01019,18/03/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-01019,18/03/2026,Tomato 1kg,Vegetables,3,40
+INV-01019,18/03/2026,Toor Dal 1kg,Grocery,6,165
+INV-01020,18/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-01020,18/03/2026,Eggs Dozen,Dairy,2,84
+INV-01021,19/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-01021,19/03/2026,Eggs Dozen,Dairy,3,84
+INV-01022,19/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-01022,19/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-01022,19/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-01022,19/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-01023,19/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01023,19/03/2026,Amul Milk 1L,Dairy,5,68
+INV-01023,19/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-01024,19/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-01024,19/03/2026,Onion 1kg,Vegetables,3,35
+INV-01024,19/03/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-01024,19/03/2026,Eggs Dozen,Dairy,4,84
+INV-01025,19/03/2026,Potato 1kg,Vegetables,1,30
+INV-01025,19/03/2026,Eggs Dozen,Dairy,5,84
+INV-01025,19/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-01026,19/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01026,19/03/2026,Haldi Powder 200g,Spices,1,60
+INV-01026,19/03/2026,Eggs Dozen,Dairy,6,84
+INV-01026,19/03/2026,Parle-G 10-pack,Snacks,5,100
+INV-01027,19/03/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-01027,19/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-01027,19/03/2026,Basmati Rice 5kg,Grocery,2,540
+INV-01027,19/03/2026,Potato 1kg,Vegetables,3,30
+INV-01028,19/03/2026,Surf Excel 1kg,Household,5,130
+INV-01029,19/03/2026,Mustard Oil 1L,Grocery,5,160
+INV-01029,19/03/2026,Amul Butter 500g,Dairy,2,285
+INV-01029,19/03/2026,Surf Excel 1kg,Household,5,130
+INV-01029,19/03/2026,Amul Milk 1L,Dairy,3,68
+INV-01030,19/03/2026,Tea Powder 250g,Beverages,1,130
+INV-01030,19/03/2026,Tomato 1kg,Vegetables,1,40
+INV-01030,19/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01031,19/03/2026,Toor Dal 1kg,Grocery,2,165
+INV-01032,19/03/2026,Toor Dal 1kg,Grocery,1,165
+INV-01030,19/03/2026,Tomato 1kg,Vegetables,1,40
+INV-01026,19/03/2026,Eggs Dozen,Dairy,6,84
+INV-01032,19/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-01033,20/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-01034,20/03/2026,Surf Excel 1kg,Household,6,130
+INV-01034,20/03/2026,Amul Milk 1L,Dairy,5,68
+INV-01034,20/03/2026,Amul Butter 500g,Dairy,3,285
+INV-01034,20/03/2026,Potato 1kg,Vegetables,1,30
+INV-01035,20/03/2026,Ghee 500ml,Grocery,1,340
+INV-01035,20/03/2026,Potato 1kg,Vegetables,1,30
+INV-01035,20/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-01036,20/03/2026,Sunflower Oil 1L,Grocery,3,145
+INV-01036,20/03/2026,Coffee 100g,Beverages,5,215
+INV-01036,20/03/2026,Tomato 1kg,Vegetables,6,40
+INV-01036,20/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01037,20/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-01037,20/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-01037,20/03/2026,Potato 1kg,Vegetables,1,30
+INV-01038,20/03/2026,Red Chilli Powder 200g,Spices,1,90
+INV-01039,20/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01039,20/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-01040,20/03/2026,Eggs Dozen,Dairy,2,84
+INV-01040,20/03/2026,Britannia Bread,Bakery,2,45
+INV-01041,20/03/2026,Onion 1kg,Vegetables,2,35
+INV-01041,20/03/2026,Tomato 1kg,Vegetables,5,40
+INV-01042,20/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-01042,20/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-01042,20/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-01042,20/03/2026,Tomato 1kg,Vegetables,4,40
+INV-01043,21/03/2026,Tata Salt 1kg,Grocery,5,28
+INV-01043,21/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-01043,21/03/2026,Eggs Dozen,Dairy,6,84
+INV-01043,21/03/2026,Britannia Bread,Bakery,2,45
+INV-01044,21/03/2026,Parle-G 10-pack,Snacks,-2,100
+INV-01044,21/03/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-01044,21/03/2026,Eggs Dozen,Dairy,6,84
+INV-01044,21/03/2026,Tea Powder 250g,Beverages,3,130
+INV-01045,21/03/2026,Onion 1kg,Vegetables,2,35
+INV-01045,21/03/2026,Eggs Dozen,Dairy,4,84
+INV-01046,21/03/2026,Parle-G 10-pack,Snacks,1,100
+INV-01046,21/03/2026,Coffee 100g,Beverages,6,215
+INV-01046,21/03/2026,Britannia Bread,Bakery,1,45
+INV-01047,21/03/2026,Potato 1kg,Vegetables,2,30
+INV-01047,21/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-01047,21/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01048,21/03/2026,Ghee 500ml,Grocery,1,340
+INV-01048,21/03/2026,Mustard Oil 1L,Grocery,6,160
+INV-01048,21/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-01049,21/03/2026,Tata Salt 1kg,Grocery,4,28
+INV-01049,21/03/2026,Toor Dal 1kg,Grocery,3,165
+INV-01050,21/03/2026,Sugar 1kg,Grocery,3,46
+INV-01050,21/03/2026,Haldi Powder 200g,Spices,5,60
+INV-01051,21/03/2026,Ghee 500ml,Grocery,3,340
+INV-01051,21/03/2026,Haldi Powder 200g,Spices,1,60
+INV-01052,21/03/2026,Onion 1kg,Vegetables,6,35
+INV-01052,21/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-01052,21/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-01052,21/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-01053,N/A,Lifebuoy Soap 4-pack,Household,6,120
+INV-01053,21/03/2026,Onion 1kg,Vegetables,3,35
+INV-01053,21/03/2026,Tata Salt 1kg,Grocery,1,28
+INV-01053,21/03/2026,Potato 1kg,Vegetables,6,30
+INV-01054,21/03/2026,Sunflower Oil 1L,Grocery,3,145
+INV-01054,21/03/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-01054,21/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01054,21/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-01055,21/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-01055,21/03/2026,Tomato 1kg,Vegetables,1,40
+INV-01065,22/03/2026,Surf Excel 1kg,Household,1,130
+INV-01056,21/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-01056,21/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-01056,21/03/2026,Amul Butter 500g,Dairy,2,285
+INV-01056,21/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-01057,21/03/2026,Sugar 1kg,Grocery,6,46
+INV-01057,21/03/2026,Toor Dal 1kg,Grocery,6,165
+INV-01058,21/03/2026,Coffee 100g,Beverages,5,215
+INV-01058,21/03/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-01058,21/03/2026,Potato 1kg,Vegetables,2,30
+INV-01058,21/03/2026,Onion 1kg,Vegetables,4,35
+INV-01059,21/03/2026,Britannia Bread,Bakery,1,45
+INV-01059,21/03/2026,Sugar 1kg,Grocery,4,46
+INV-01059,21/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01060,21/03/2026,Eggs Dozen,Dairy,4,84
+INV-01061,22/03/2026,Britannia Bread,Bakery,5,45
+INV-01062,22/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-01062,22/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-01062,22/03/2026,Sugar 1kg,Grocery,4,46
+INV-01062,22/03/2026,Amul Milk 1L,Dairy,4,68
+INV-01063,22/03/2026,Eggs Dozen,Dairy,6,84
+INV-01063,22/03/2026,Potato 1kg,Vegetables,5,30
+INV-01064,22/03/2026,Ghee 500ml,Grocery,3,340
+INV-01064,22/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01065,22/03/2026,Surf Excel 1kg,Household,1,130
+INV-01065,22/03/2026,Onion 1kg,Vegetables,6,35
+INV-01065,22/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01066,22/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-01066,22/03/2026,Mustard Oil 1L,Grocery,1,160
+INV-01066,22/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-01066,15/08/2099,Potato 1kg,Vegetables,2,30
+INV-01067,22/03/2026,Potato 1kg,Vegetables,4,30
+INV-01067,22/03/2026,Coffee 100g,Beverages,1,215
+INV-01067,22/03/2026,Sugar 1kg,Grocery,2,46
+INV-01068,22/03/2026,Surf Excel 1kg,Household,2,130
+INV-01068,22/03/2026,Parle-G 10-pack,Snacks,6,100
+INV-01069,22/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-01070,22/03/2026,Ghee 500ml,Grocery,5,340
+INV-01071,22/03/2026,Red Chilli Powder 200g,Spices,3,90
+INV-01071,22/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-01072,22/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01073,22/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-01073,22/03/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-01073,22/03/2026,Mustard Oil 1L,Grocery,2,160
+INV-01073,22/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-01074,22/03/2026,Eggs Dozen,Dairy,6,84
+INV-01074,22/03/2026,Amul Milk 1L,Dairy,2,68
+INV-01074,22/03/2026,Potato 1kg,Vegetables,6,30
+INV-01075,22/03/2026,Britannia Bread,Bakery,5,45
+INV-01076,23/03/2026,Haldi Powder 200g,Spices,2,60
+INV-01077,23/03/2026,Red Chilli Powder 200g,Spices,2,90
+INV-01078,23/03/2026,Toor Dal 1kg,Grocery,1,165
+INV-01078,23/03/2026,Coffee 100g,Beverages,1,215
+INV-01078,23/03/2026,Tomato 1kg,Vegetables,4,40
+INV-01079,23/03/2026,Surf Excel 1kg,Household,1,130
+INV-01079,23/03/2026,Parle-G 10-pack,Snacks,3,100
+INV-01079,23/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-01080,23/03/2026,Ghee 500ml,Grocery,1,340
+INV-01080,23/03/2026,Britannia Bread,Bakery,3,45
+INV-01080,23/03/2026,Amul Butter 500g,Dairy,4,285
+INV-01080,23/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-01081,23/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-01082,23/03/2026,Eggs Dozen,Dairy,2,84
+INV-01082,23/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-01082,23/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-01082,23/03/2026,Toor Dal 1kg,Grocery,3,165
+INV-01083,23/03/2026,Britannia Bread,Bakery,3,45
+INV-01083,23/03/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-01083,23/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-01083,23/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-01084,23/03/2026,Ghee 500ml,Grocery,1,340
+INV-01084,23/03/2026,Amul Butter 500g,Dairy,6,285
+INV-01084,23/03/2026,Haldi Powder 200g,Spices,3,60
+INV-01085,23/03/2026,Basmati Rice 5kg,Grocery,2,540
+INV-01079,23/03/2026,Surf Excel 1kg,Household,1,130
+INV-01085,23/03/2026,Eggs Dozen,Dairy,3,84
+INV-01085,23/03/2026,Haldi Powder 200g,Spices,4,60
+INV-01085,23/03/2026,Ghee 500ml,Grocery,6,340
+INV-01086,23/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01086,23/03/2026,Colgate Toothpaste 200g,Personal care,5,110
+INV-01087,23/03/2026,Tea Powder 250g,Beverages,5,130
+INV-01087,yesterday,Ghee 500ml,Grocery,2,340
+INV-01088,23/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-01088,23/03/2026,Potato 1kg,Vegetables,2,30
+INV-01085,23/03/2026,Haldi Powder 200g,Spices,4,60
+INV-01088,23/03/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-01088,23/03/2026,Coffee 100g,Beverages,6,215
+INV-01089,23/03/2026,Onion 1kg,Vegetables,6,35
+INV-01089,23/03/2026,Eggs Dozen,Dairy,2,84
+INV-01090,24/03/2026,Red Chilli Powder 200g,Spices,6,90
+INV-01090,24/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-01091,24/03/2026,Tea Powder 250g,Beverages,2,130
+INV-01091,24/03/2026,Dettol Handwash 500ml,Personal care,6,95
+INV-01092,24/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01092,24/03/2026,Sunflower Oil 1L,Grocery,5,145
+INV-01093,24/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-01094,24/03/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-01094,24/03/2026,Basmati Rice 5kg,Grocery,4,540
+INV-01095,24/03/2026,Red Chilli Powder 200g,Spices,6,90
+INV-01095,24/03/2026,Coffee 100g,Beverages,3,215
+INV-01095,24/03/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-01095,24/03/2026,Tomato 1kg,Vegetables,2,40
+INV-01096,24/03/2026,Sugar 1kg,Grocery,2,46
+INV-01097,24/03/2026,Dettol Handwash 500ml,Personal care,5,95
+INV-01098,24/03/2026,Potato 1kg,Vegetables,5,30
+INV-01098,24/03/2026,Onion 1kg,Vegetables,2,35
+INV-01098,24/03/2026,Ghee 500ml,Grocery,2,340
+INV-01099,24/03/2026,Parle-G 10-pack,Snacks,1,100
+INV-01100,24/03/2026,Sugar 1kg,Grocery,6,46
+INV-01100,24/03/2026,Amul Butter 500g,Dairy,6,285
+INV-01100,24/03/2026,Potato 1kg,Vegetables,3,30
+INV-01100,24/03/2026,Amul Milk 1L,Dairy,2,68
+INV-01101,24/03/2026,Amul Milk 1L,Dairy,2,68
+INV-01101,24/03/2026,Sugar 1kg,Grocery,1,46
+INV-01101,24/03/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-01101,24/03/2026,Mustard Oil 1L,Grocery,1,160
+INV-01102,24/03/2026,Tea Powder 250g,Beverages,6,130
+INV-01102,24/03/2026,Ghee 500ml,Grocery,2,340
+INV-01102,24/03/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-01103,24/03/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-01104,24/03/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-01104,24/03/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-01104,24/03/2026,Coffee 100g,Beverages,1,215
+INV-01104,24/03/2026,Ghee 500ml,Grocery,5,340
+INV-01105,25/03/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-01105,25/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01105,25/03/2026,Britannia Bread,Bakery,5,45
+INV-01105,25/03/2026,Potato 1kg,Vegetables,5,30
+INV-01106,25/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01107,25/03/2026,Coffee 100g,Beverages,5,215
+INV-01107,25/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01107,25/03/2026,Ghee 500ml,Grocery,6,340
+INV-01107,25/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01108,25/03/2026,Amul Butter 500g,Dairy,2,285
+INV-01108,25/03/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-01108,25/03/2026,Tomato 1kg,Vegetables,4,40
+INV-01108,25/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01109,25/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-01109,25/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01109,25/03/2026,Coffee 100g,Beverages,3,215
+INV-01110,25/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-01111,25/03/2026,Coffee 100g,Beverages,4,215
+INV-01111,25/03/2026,Tomato 1kg,Vegetables,1,40
+INV-01112,25/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-01113,25/03/2026,Britannia Bread,Bakery,3,45
+INV-01113,25/03/2026,Tea Powder 250g,Beverages,4,130
+INV-01114,25/03/2026,Aashirvaad Atta 5kg,Grocery,4,275
+INV-01115,25/03/2026,Coffee 100g,Beverages,3,215
+INV-01115,25/03/2026,Sunflower Oil 1L,Grocery,3,145
+INV-01116,25/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-01116,25/03/2026,Colgate Toothpaste 200g,Personal care,1,110
+INV-01117,25/03/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-01118,25/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01118,25/03/2026,Amul Butter 500g,Dairy,6,285
+INV-01118,25/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-01119,26/03/2026,Britannia Bread,Bakery,4,45
+INV-01119,26/03/2026,Eggs Dozen,Dairy,1,84
+INV-01120,26/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-01120,26/03/2026,Onion 1kg,Vegetables,2,35
+INV-01121,26/03/2026,Sugar 1kg,Grocery,6,46
+INV-01109,25/03/2026,Coffee 100g,Beverages,3,215
+INV-01121,26/03/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-01122,26/03/2026,Red Chilli Powder 200g,Spices,3,90
+INV-01122,26/03/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-01122,26/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-01122,26/03/2026,Coffee 100g,Beverages,1,215
+INV-01123,26/03/2026,Mustard Oil 1L,Grocery,5,160
+INV-01130,26/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01123,26/03/2026,Basmati Rice 5kg,Grocery,3,₹540
+INV-01124,26/03/2026,Coffee 100g,Beverages,4,215
+INV-01125,26/03/2026,Eggs Dozen,Dairy,2,84
+INV-01125,26/03/2026,Basmati Rice 5kg,Grocery,2,540
+INV-01125,26/03/2026,Potato 1kg,Vegetables,5,30
+INV-01125,26/03/2026,Amul Milk 1L,Dairy,6,68
+INV-01126,26/03/2026,Coffee 100g,Beverages,5,215
+INV-01126,26/03/2026,Tea Powder 250g,Beverages,1,130
+INV-01126,26/03/2026,Sunflower Oil 1L,Grocery,2,145
+INV-01126,26/03/2026,Potato 1kg,Vegetables,5,30
+INV-01127,26/03/2026,Potato 1kg,Vegetables,2,30
+INV-01127,26/03/2026,Tomato 1kg,Vegetables,1,40
+INV-01127,26/03/2026,Eggs Dozen,Dairy,2,84
+INV-01128,26/03/2026,Toor Dal 1kg,Grocery,3,165
+INV-01128,26/03/2026,Tomato 1kg,Vegetables,1,40
+INV-01129,26/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-01129,26/03/2026,Surf Excel 1kg,Household,5,130
+INV-01130,26/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-01130,26/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01130,26/03/2026,Toor Dal 1kg,Grocery,2,165
+INV-01131,26/03/2026,Surf Excel 1kg,Household,-1,130
+INV-01131,26/03/2026,Red Chilli Powder 200g,Spices,6,90
+INV-01132,27/03/2026,Coffee 100g,Beverages,5,215
+INV-01132,27/03/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-01133,27/03/2026,Sunflower Oil 1L,Grocery,3,145
+INV-01134,27/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-01134,27/03/2026,Britannia Bread,Bakery,5,45
+INV-01134,27/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-01135,27/03/2026,Amul Milk 1L,Dairy,6,68
+INV-01135,27/03/2026,Sugar 1kg,Grocery,3,46
+INV-01135,27/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-01136,27/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01136,27/03/2026,Mustard Oil 1L,Grocery,1,160
+INV-01136,27/03/2026,Lifebuoy Soap 4-pack,Household,5,120
+INV-01136,27/03/2026,Potato 1kg,Vegetables,6,30
+INV-01137,27/03/2026,Amul Milk 1L,Dairy,6,68
+INV-01138,27/03/2026,Tea Powder 250g,Beverages,3,130
+INV-01138,27/03/2026,Potato 1kg,Vegetables,5,30
+INV-01138,27/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01139,27/03/2026,Sugar 1kg,Grocery,4,46
+INV-01139,27/03/2026,Potato 1kg,Vegetables,5,30
+INV-01139,27/03/2026,Onion 1kg,Vegetables,6,35
+INV-01140,27/03/2026,Amul Milk 1L,Dairy,6,68
+INV-01140,27/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-01140,27/03/2026,Potato 1kg,Vegetables,2,30
+INV-01140,27/03/2026,Ghee 500ml,Grocery,1,340
+INV-01141,27/03/2026,Basmati Rice 5kg,Grocery,4,540
+INV-01142,27/03/2026,Colgate Toothpaste 200g,Personal care,2,110
+INV-01143,27/03/2026,Tea Powder 250g,Beverages,5,130
+INV-01143,27/03/2026,Toor Dal 1kg,Grocery,6,165
+INV-01143,27/03/2026,Maggi Noodles 12-pack,Snacks,2,168
+INV-01143,27/03/2026,Parle-G 10-pack,Snacks,1,100
+INV-01144,27/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-01144,27/03/2026,Red Chilli Powder 200g,Spices,1,90
+INV-01145,27/03/2026,Red Chilli Powder 200g,Spices,3,90
+INV-01145,27/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01145,27/03/2026,Eggs Dozen,Dairy,1,84
+INV-01146,28/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01146,28/03/2026,Britannia Bread,Bakery,5,45
+INV-01146,28/03/2026,Colgate Toothpaste 200g,Personal care,1,₹110
+INV-01147,28/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-01147,28/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-01148,28/03/2026,Amul Milk 1L,Dairy,4,68
+INV-01148,28/03/2026,Toor Dal 1kg,Grocery,2,165
+INV-01148,28/03/2026,Tomato 1kg,Vegetables,6,40
+INV-01148,28/03/2026,Sugar 1kg,Grocery,4,46
+INV-01149,28/03/2026,Coffee 100g,Beverages,1,215
+INV-01149,28/03/2026,Tea Powder 250g,Beverages,5,130
+INV-01149,28/03/2026,Colgate Toothpaste 200g,Personal care,3,110
+INV-01150,28/03/2026,Eggs Dozen,Dairy,5,84
+INV-01150,28/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-01150,28/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-01151,28/03/2026,Sunflower Oil 1L,Grocery,1,145
+INV-01151,28/03/2026,Sugar 1kg,Grocery,3,46
+INV-01151,28/03/2026,Haldi Powder 200g,Spices,4,60
+INV-01152,28/03/2026,Onion 1kg,Vegetables,4,35
+INV-01152,28/03/2026,Potato 1kg,Vegetables,2,30
+INV-01153,28/03/2026,Dettol Handwash 500ml,Personal care,3,95
+INV-01154,28/03/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-01154,28/03/2026,Toor Dal 1kg,Grocery,1,165
+INV-01154,28/03/2026,Haldi Powder 200g,Spices,4,60
+INV-01155,28/03/2026,Parle-G 10-pack,Snacks,3,100
+INV-01155,28/03/2026,Coffee 100g,Beverages,2,215
+INV-01156,28/03/2026,Aashirvaad Atta 5kg,Grocery,1,275
+INV-01156,28/03/2026,Tata Salt 1kg,Grocery,2,28
+INV-01156,28/03/2026,Parle-G 10-pack,Snacks,1,100
+INV-01157,28/03/2026,Amul Butter 500g,Dairy,2,285
+INV-01157,28/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-01157,28/03/2026,Amul Milk 1L,Dairy,4,₹68
+INV-01157,28/03/2026,Sugar 1kg,Grocery,6,46
+INV-01158,28/03/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-01158,28/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01158,28/03/2026,Sugar 1kg,Grocery,6,46
+INV-01159,28/03/2026,Mustard Oil 1L,Grocery,1,160
+INV-01159,28/03/2026,Colgate Toothpaste 200g,Personal care,4,110
+INV-01160,28/03/2026,Lifebuoy Soap 4-pack,Household,3,120
+INV-01160,28/03/2026,Amul Butter 500g,Dairy,1,285
+INV-01160,28/03/2026,Tata Salt 1kg,Grocery,6,28
+INV-01160,28/03/2026,Basmati Rice 5kg,Grocery,5,540
+INV-01161,28/03/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-01162,28/03/2026,Tata Salt 1kg,Grocery,5,28
+INV-01163,28/03/2026,Basmati Rice 5kg,Grocery,3,540
+INV-01163,28/03/2026,Onion 1kg,Vegetables,6,35
+INV-01163,28/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-01164,29/03/2026,Mustard Oil 1L,Grocery,3,160
+INV-01164,29/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-01165,29/03/2026,Dettol Handwash 500ml,Personal care,1,95
+INV-01165,29/03/2026,Coffee 100g,Beverages,3,215
+INV-01165,29/03/2026,Surf Excel 1kg,Household,2,130
+INV-01166,29/03/2026,Haldi Powder 200g,Spices,1,60
+INV-01166,29/03/2026,Tata Salt 1kg,Grocery,5,28
+INV-01167,29/03/2026,Mustard Oil 1L,Grocery,5,160
+INV-01168,29/03/2026,Eggs Dozen,Dairy,2,84
+INV-01168,29/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-01168,29/03/2026,Haldi Powder 200g,Spices,3,60
+INV-01169,29/03/2026,Aashirvaad Atta 5kg,Grocery,3,275
+INV-01169,29/03/2026,Sunflower Oil 1L,Grocery,5,145
+INV-01170,29/03/2026,Eggs Dozen,Dairy,2,84
+INV-01170,29/03/2026,Coffee 100g,Beverages,1,215
+INV-01170,29/03/2026,Toor Dal 1kg,Grocery,4,165
+INV-01171,29/03/2026,Tata Salt 1kg,Grocery,4,28
+INV-01172,29/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01173,29/03/2026,Aashirvaad Atta 5kg,Grocery,6,275
+INV-01173,29/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-01173,29/03/2026,Potato 1kg,Vegetables,6,30
+INV-01173,29/03/2026,Onion 1kg,Vegetables,4,35
+INV-01174,15/08/2099,Red Chilli Powder 200g,Spices,6,90
+INV-01185,30/03/2026,Britannia Bread,Bakery,5,45
+INV-01174,29/03/2026,Maggi Noodles 12-pack,Snacks,6,168
+INV-01174,29/03/2026,Mustard Oil 1L,Grocery,5,160
+INV-01175,29/03/2026,Dettol Handwash 500ml,Personal care,4,95
+INV-01176,29/03/2026,Sunflower Oil 1L,Grocery,4,145
+INV-01176,29/03/2026,Lifebuoy Soap 4-pack,Household,1,120
+INV-01177,29/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01177,29/03/2026,Surf Excel 1kg,Household,4,130
+INV-01177,29/03/2026,Tomato 1kg,Vegetables,2,40
+INV-01177,29/03/2026,Lifebuoy Soap 4-pack,Household,2,120
+INV-01178,29/03/2026,Potato 1kg,Vegetables,3,30
+INV-01178,29/03/2026,Haldi Powder 200g,Spices,4,60
+INV-01179,30/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-01179,30/03/2026,Coffee 100g,Beverages,1,215
+INV-01179,30/03/2026,Amul Milk 1L,Dairy,4,68
+INV-01180,30/03/2026,Parle-G 10-pack,Snacks,4,100
+INV-01201,31/03/2026,Surf Excel 1kg,Household,4,130
+INV-01181,30/03/2026,Aashirvaad Atta 5kg,Grocery,5,275
+INV-01181,30/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-01181,30/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-01181,30/03/2026,Parle-G 10-pack,Snacks,5,100
+INV-01182,30/03/2026,Britannia Bread,Bakery,6,45
+INV-01183,30/03/2026,Maggi Noodles 12-pack,Snacks,5,168
+INV-01184,30/03/2026,Red Chilli Powder 200g,Spices,5,90
+INV-01185,30/03/2026,Britannia Bread,Bakery,5,45
+INV-01185,30/03/2026,Onion 1kg,Vegetables,2,35
+INV-01195,31/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-01185,30/03/2026,Tea Powder 250g,Beverages,5,130
+INV-01185,30/03/2026,Ghee 500ml,Grocery,2,340
+INV-01186,30/03/2026,Britannia Bread,Bakery,6,45
+INV-01186,30/03/2026,Sunflower Oil 1L,Grocery,5,145
+INV-01186,30/03/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-01186,30/03/2026,Mustard Oil 1L,Grocery,4,160
+INV-01187,30/03/2026,Eggs Dozen,Dairy,2,84
+INV-01187,30/03/2026,Lifebuoy Soap 4-pack,Household,6,120
+INV-01187,30/03/2026,Ghee 500ml,Grocery,6,340
+INV-01188,30/03/2026,Colgate Toothpaste 200g,Personal care,6,110
+INV-01189,31/03/2026,Tata Salt 1kg,Grocery,3,28
+INV-01189,31/03/2026,Onion 1kg,Vegetables,5,35
+INV-01189,31/03/2026,Potato 1kg,Vegetables,1,30
+INV-01189,31/03/2026,Coffee 100g,Beverages,4,215
+INV-01190,31/03/2026,Red Chilli Powder 200g,Spices,1,--
+INV-01190,31/03/2026,Britannia Bread,Bakery,5,45
+INV-01191,31/03/2026,Surf Excel 1kg,Household,5,130
+INV-01192,31/03/2026,Maggi Noodles 12-pack,Snacks,1,168
+INV-01192,31/03/2026,Amul Milk 1L,Dairy,1,68
+INV-01192,31/03/2026,Tomato 1kg,Vegetables,2,40
+INV-01192,31/03/2026,Surf Excel 1kg,Household,2,130
+INV-01193,31/03/2026,Dettol Handwash 500ml,Personal care,2,95
+INV-01194,31/03/2026,Coffee 100g,Beverages,3,215
+INV-01194,31/03/2026,Eggs Dozen,Dairy,4,84
+INV-01195,31/03/2026,Mustard Oil 1L,Grocery,5,160
+INV-01195,31/03/2026,Surf Excel 1kg,Household,6,130
+INV-01195,31/03/2026,Maggi Noodles 12-pack,Snacks,3,168
+INV-01189,31/03/2026,Onion 1kg,Vegetables,5,35
+INV-01195,31/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01196,31/03/2026,Sunflower Oil 1L,Grocery,5,145
+INV-01196,31/03/2026,Onion 1kg,Vegetables,5,35
+INV-01196,31/03/2026,Basmati Rice 5kg,Grocery,4,540
+INV-01197,31/03/2026,Red Chilli Powder 200g,Spices,3,90
+INV-01197,31/03/2026,Toor Dal 1kg,Grocery,5,165
+INV-01198,31/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-01199,31/03/2026,Tata Salt 1kg,Grocery,2,28
+INV-01199,31/03/2026,Red Chilli Powder 200g,Spices,4,90
+INV-01199,31/03/2026,Basmati Rice 5kg,Grocery,6,540
+INV-01200,31/03/2026,Tomato 1kg,Vegetables,4,40
+INV-01200,31/03/2026,Maggi Noodles 12-pack,Snacks,4,168
+INV-01200,31/03/2026,Lifebuoy Soap 4-pack,Household,4,120
+INV-01200,31/03/2026,Britannia Bread,Bakery,5,45
+INV-01201,31/03/2026,Surf Excel 1kg,Household,4,130
+INV-01201,31/03/2026,Aashirvaad Atta 5kg,Grocery,2,275
+INV-01191,31/03/2026,Surf Excel 1kg,Household,5,130

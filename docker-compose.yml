@@ -20,6 +20,9 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://vyapnexa:vyapnexa@db:5432/vyapnexa
       CORS_ORIGINS: http://localhost:5173
+      BRONZE_DIR: /app/storage/bronze
+    volumes:
+      - uploads:/app/storage
     ports:
       - "8000:8000"
     depends_on:
@@ -28,3 +31,4 @@ services:
 
 volumes:
   pgdata:
+  uploads:

@@ -2,12 +2,9 @@ import { Route, Routes } from "react-router-dom";
 
 import { AppLayout } from "./components/layout/AppLayout";
 import { DashboardPage } from "./features/dashboard/DashboardPage";
-import {
-  AssistantPage,
-  DataQualityPage,
-  SettingsPage,
-  UploadPage,
-} from "./features/placeholders";
+import { DataQualityPage } from "./features/data-quality/DataQualityPage";
+import { UploadPage } from "./features/datasets/UploadPage";
+import { AssistantPage, SettingsPage } from "./features/placeholders";
 
 export default function App() {
   return (
@@ -16,6 +13,7 @@ export default function App() {
         <Route index element={<DashboardPage />} />
         <Route path="upload" element={<UploadPage />} />
         <Route path="data-quality" element={<DataQualityPage />} />
+        <Route path="data-quality/:runId" element={<DataQualityPage />} />
         <Route path="assistant" element={<AssistantPage />} />
         <Route path="settings" element={<SettingsPage />} />
       </Route>
