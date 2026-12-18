@@ -2,7 +2,7 @@ import { screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { healthy, mockApi } from "./test/mockApi";
+import { emptyOverview, healthy, mockApi } from "./test/mockApi";
 import { renderApp } from "./test/renderApp";
 
 afterEach(() => {
@@ -11,7 +11,7 @@ afterEach(() => {
 
 describe("App", () => {
   it("shows the dashboard with honest empty KPI cards", () => {
-    mockApi({ "GET /health": healthy });
+    mockApi({ "GET /health": healthy, "GET /metrics/overview": emptyOverview });
     renderApp();
 
     expect(screen.getByRole("heading", { name: "Dashboard" })).toBeInTheDocument();
@@ -19,21 +19,24 @@ describe("App", () => {
   });
 
   it("reports a connected backend", async () => {
-    mockApi({ "GET /health": healthy });
+    mockApi({ "GET /health": healthy, "GET /metrics/overview": emptyOverview });
     renderApp();
 
     expect(await screen.findByTitle("Backend and database connected · v0.1.0")).toBeInTheDocument();
   });
 
   it("reports when the database is unavailable", async () => {
-    mockApi({ "GET /health": { ...healthy, status: "degraded", database: "unavailable" } });
+    mockApi({
+      "GET /health": { ...healthy, status: "degraded", database: "unavailable" },
+      "GET /metrics/overview": emptyOverview,
+    });
     renderApp();
 
     expect(await screen.findByTitle("Backend up · database unavailable")).toBeInTheDocument();
   });
 
   it("navigates to the upload screen", async () => {
-    mockApi({ "GET /health": healthy, "GET /runs": [] });
+    mockApi({ "GET /health": healthy, "GET /runs": [], "GET /metrics/overview": emptyOverview });
     renderApp();
 
     const sidebar = screen.getByRole("navigation", { name: "Main" });

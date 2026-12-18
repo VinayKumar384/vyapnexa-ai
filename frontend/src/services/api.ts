@@ -37,6 +37,56 @@ export type RemovedPage = {
   items: RemovedRow[];
 };
 
+export type Kpi = {
+  key: "revenue" | "orders" | "aov" | "units";
+  label: string;
+  value: number | null;
+  previous: number | null;
+  change_pct: number | null;
+};
+
+export type Overview = {
+  has_data: boolean;
+  range: {
+    available_start: string;
+    available_end: string;
+    start: string;
+    end: string;
+    previous_start: string;
+    previous_end: string;
+  } | null;
+  kpis: Kpi[];
+  trend: { date: string; revenue: number; orders: number }[];
+  top_products: { product: string; revenue: number; units: number; orders: number; share_pct: number }[];
+  categories: { category: string; revenue: number; units: number; share_pct: number }[];
+};
+
+export type Evidence = {
+  metric: string;
+  label: string;
+  definition: string;
+  formula: string;
+  start: string;
+  end: string;
+  value: number | null;
+  rows_used: number;
+  recomputed_value: number | null;
+  verified: boolean;
+  sample_title: string;
+  sample: {
+    filename: string;
+    source_row: number;
+    order_id: string;
+    order_date: string;
+    product: string;
+    quantity: number;
+    unit_price: number;
+    line_total: number;
+  }[];
+};
+
+export type DateRange = { start?: string; end?: string };
+
 /** An error from the API, with a message that is safe to show to the user. */
 export class ApiError extends Error {
   status: number;
@@ -77,7 +127,18 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   return (await response.json()) as T;
 }
 
+function rangeParams(range: DateRange, extra: Record<string, string> = {}): string {
+  const params = new URLSearchParams(extra);
+  if (range.start) params.set("start", range.start);
+  if (range.end) params.set("end", range.end);
+  const text = params.toString();
+  return text ? `?${text}` : "";
+}
+
 export const api = {
+  overview: (range: DateRange) => request<Overview>(`/metrics/overview${rangeParams(range)}`),
+  evidence: (metric: string, range: DateRange) =>
+    request<Evidence>(`/metrics/evidence${rangeParams(range, { metric })}`),
   health: () => request<HealthResponse>("/health"),
   listRuns: () => request<Run[]>("/runs"),
   getRun: (id: number) => request<Run>(`/runs/${id}`),

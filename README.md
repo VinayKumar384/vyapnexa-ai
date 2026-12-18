@@ -5,13 +5,15 @@ _Every number verified. Every insight explained._
 
 Vyapnexa AI (say "vyaap-NEX-uh") turns messy sales and inventory spreadsheets from small businesses into validated data, dashboards and AI answers. SQL and tested Python calculate every number. The AI only explains them.
 
-![Status](https://img.shields.io/badge/phase-2%20data%20pipeline-0f3d3e) ![License](https://img.shields.io/badge/license-MIT-blue)
+![Status](https://img.shields.io/badge/phase-3%20dashboards-0f3d3e) ![License](https://img.shields.io/badge/license-MIT-blue)
+
+![Dashboard on a laptop](docs/screenshots/dashboard.png)
 
 ![Data quality report on a laptop](docs/screenshots/data-quality.png)
 
 | Dashboard (phone) | Data quality (phone) |
 | --- | --- |
-| ![Dashboard on a phone](docs/screenshots/mobile.png) | ![Data quality on a phone](docs/screenshots/data-quality-mobile.png) |
+| ![Dashboard on a phone](docs/screenshots/dashboard-mobile.png) | ![Data quality on a phone](docs/screenshots/data-quality-mobile.png) |
 
 ## Architecture
 
@@ -113,7 +115,7 @@ GitHub Actions runs all of these on every push and pull request.
 
 - [x] **Phase 1, foundation:** PWA shell, FastAPI, PostgreSQL, health check, CI
 - [x] **Phase 2, data engineering:** CSV/Excel upload, bronze/silver/gold layers, data quality score
-- [ ] **Phase 3, business intelligence:** KPIs, trends, dashboards
+- [x] **Phase 3, business intelligence:** KPIs, trends, dashboards, date filter, "Show your work", overlap-safe uploads
 - [ ] **Phase 4, AI assistant:** metric tools, "Show your work", pluggable LLM
 - [ ] **Phase 5, evaluation:** 50-question accuracy suite in CI
 - [ ] **Phase 6, deployment:** live demo with sample data
@@ -121,7 +123,7 @@ GitHub Actions runs all of these on every push and pull request.
 ## Known limitations
 
 - **No login yet.** Everyone shares one demo workspace. Every query already filters by `organization_id`, so adding users later only changes how the workspace is chosen.
-- **Overlapping files add up.** Two different files that contain the same sales (say, two exports with overlapping dates) are both loaded. Handling overlap comes with the dashboards in Phase 3.
+- **Overlap is matched exactly.** A line is skipped as "already uploaded" only when order ID, date, product, quantity and price all match a line loaded earlier. A corrected export with a changed price is loaded as new.
 - **Uploaded files live on local disk.** That is fine locally and in Docker (a volume is mounted), but free hosts wipe disk on restart.
 
 ## License

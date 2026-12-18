@@ -6,6 +6,10 @@ export const reasons: Record<string, ReasonInfo> = {
     label: "Duplicate row",
     hint: "An identical line already appeared earlier in the file. The first copy was kept.",
   },
+  already_loaded: {
+    label: "Already uploaded",
+    hint: "This exact line was already loaded from an earlier file, so it was not counted twice.",
+  },
   invalid_date: {
     label: "Invalid date",
     hint: "The date could not be read, for example 31/02/2026.",

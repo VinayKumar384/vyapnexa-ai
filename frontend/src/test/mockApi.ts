@@ -1,6 +1,6 @@
 import { vi } from "vitest";
 
-import type { Run } from "../services/api";
+import type { Evidence, Overview, Run } from "../services/api";
 
 type Reply = { status?: number; body: unknown };
 
@@ -56,3 +56,65 @@ export function makeRun(overrides: Partial<Run> = {}): Run {
     ...overrides,
   };
 }
+
+export const emptyOverview: Overview = {
+  has_data: false,
+  range: null,
+  kpis: [],
+  trend: [],
+  top_products: [],
+  categories: [],
+};
+
+export const sampleOverview: Overview = {
+  has_data: true,
+  range: {
+    available_start: "2025-03-01",
+    available_end: "2025-03-31",
+    start: "2025-03-01",
+    end: "2025-03-31",
+    previous_start: "2025-01-30",
+    previous_end: "2025-02-28",
+  },
+  kpis: [
+    { key: "revenue", label: "Revenue", value: 143111, previous: 130000, change_pct: 10.1 },
+    { key: "orders", label: "Orders", value: 900, previous: 950, change_pct: -5.3 },
+    { key: "aov", label: "Average order value", value: 159, previous: null, change_pct: null },
+    { key: "units", label: "Units sold", value: 4200, previous: 4000, change_pct: 5 },
+  ],
+  trend: [
+    { date: "2025-03-01", revenue: 4000, orders: 20 },
+    { date: "2025-03-02", revenue: 5200, orders: 25 },
+  ],
+  top_products: [
+    { product: "Basmati Rice 5kg", revenue: 30000, units: 60, orders: 50, share_pct: 21 },
+    { product: "Toor Dal 1kg", revenue: 20000, units: 120, orders: 80, share_pct: 14 },
+  ],
+  categories: [{ category: "Grocery", revenue: 90000, units: 2000, share_pct: 62.9 }],
+};
+
+export const sampleEvidence: Evidence = {
+  metric: "revenue",
+  label: "Revenue",
+  definition: "Sum of quantity x unit price for every validated sales line in the period.",
+  formula: "SUM(line_total)",
+  start: "2025-03-01",
+  end: "2025-03-31",
+  value: 143111,
+  rows_used: 2978,
+  recomputed_value: 143111,
+  verified: true,
+  sample_title: "Largest sales lines behind this number",
+  sample: [
+    {
+      filename: "demo_shop_sales.csv",
+      source_row: 12,
+      order_id: "INV-1",
+      order_date: "2025-03-01",
+      product: "Basmati Rice 5kg",
+      quantity: 2,
+      unit_price: 450,
+      line_total: 900,
+    },
+  ],
+};

@@ -32,7 +32,10 @@ export function useUploadFile() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: api.uploadFile,
-    onSettled: () => queryClient.invalidateQueries({ queryKey: ["runs"] }),
+    onSettled: () => {
+      void queryClient.invalidateQueries({ queryKey: ["runs"] });
+      void queryClient.invalidateQueries({ queryKey: ["metrics"] });
+    },
   });
 }
 
@@ -40,6 +43,9 @@ export function useLoadDemo() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: api.loadDemo,
-    onSettled: () => queryClient.invalidateQueries({ queryKey: ["runs"] }),
+    onSettled: () => {
+      void queryClient.invalidateQueries({ queryKey: ["runs"] });
+      void queryClient.invalidateQueries({ queryKey: ["metrics"] });
+    },
   });
 }

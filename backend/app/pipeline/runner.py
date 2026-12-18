@@ -109,14 +109,25 @@ def _process(db: Session, run: IngestionRun, path: Path, settings: Settings, tod
 
     # Duplicates: identical order line seen earlier in the file (the first one is kept).
     is_duplicate = valid.duplicated(subset=DEDUPE_KEY, keep="first")
-    clean = valid[~is_duplicate]
+    first_seen = valid[~is_duplicate]
+
+    # Overlapping files: lines already loaded from an earlier upload are not loaded twice.
+    already_loaded = _already_loaded(db, run.organization_id, first_seen)
+    clean = first_seen.drop(index=list(already_loaded))
 
     reason_counts = Counter(invalid.values())
     if is_duplicate.any():
         reason_counts["duplicate"] = int(is_duplicate.sum())
+    if already_loaded:
+        reason_counts["already_loaded"] = len(already_loaded)
+    removed_duplicates = int(is_duplicate.sum()) + len(already_loaded)
 
     # Every removed row is kept with its reason: invalid rows and duplicate copies alike.
-    removed = {**invalid, **{int(i): "duplicate" for i in valid.index[is_duplicate]}}
+    removed = {
+        **invalid,
+        **{int(i): "duplicate" for i in valid.index[is_duplicate]},
+        **{i: "already_loaded" for i in already_loaded},
+    }
     for index, reason in sorted(removed.items()):
         db.add(
             RejectedRecord(
@@ -134,7 +145,7 @@ def _process(db: Session, run: IngestionRun, path: Path, settings: Settings, tod
         db.execute(insert(SalesTransaction), gold_rows[start : start + CHUNK])
 
     run.rows_in = len(raw)
-    run.duplicates_removed = int(is_duplicate.sum())
+    run.duplicates_removed = removed_duplicates
     run.rows_rejected = len(invalid)
     run.rows_clean = len(clean)
     run.quality_score = quality_score(run.rows_in, run.rows_clean)
@@ -142,6 +153,55 @@ def _process(db: Session, run: IngestionRun, path: Path, settings: Settings, tod
     run.column_mapping = mapping
     run.status = "succeeded"
     run.finished_at = datetime.now(UTC)
+
+
+def _line_key(
+    order_id: object, day: date, product: object, quantity: object, unit_price: object
+) -> tuple[str, date, str, Decimal, Decimal]:
+    return (
+        str(order_id),
+        day,
+        str(product),
+        Decimal(str(quantity)).quantize(Decimal("0.001")),
+        _cents(Decimal(str(unit_price))),
+    )
+
+
+def _already_loaded(db: Session, organization_id: int, rows: pd.DataFrame) -> list[int]:
+    """Row indexes whose order line already exists in this organization's gold table."""
+    if rows.empty:
+        return []
+    days = rows["order_date"].dt.date
+    existing = {
+        _line_key(r.order_id, r.order_date, r.product, r.quantity, r.unit_price)
+        for r in db.execute(
+            select(
+                SalesTransaction.order_id,
+                SalesTransaction.order_date,
+                SalesTransaction.product,
+                SalesTransaction.quantity,
+                SalesTransaction.unit_price,
+            ).where(
+                SalesTransaction.organization_id == organization_id,
+                SalesTransaction.order_date >= days.min(),
+                SalesTransaction.order_date <= days.max(),
+            )
+        )
+    }
+    if not existing:
+        return []
+    return [
+        cast(int, index)
+        for index, row in rows.iterrows()
+        if _line_key(
+            row["order_id"],
+            row["order_date"].date(),
+            row["product"],
+            row["quantity"],
+            row["unit_price"],
+        )
+        in existing
+    ]
 
 
 def _gold_row(run: IngestionRun, index: int, row: pd.Series) -> dict[str, object]:
