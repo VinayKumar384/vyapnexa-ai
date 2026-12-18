@@ -4,7 +4,8 @@ import { AppLayout } from "./components/layout/AppLayout";
 import { DashboardPage } from "./features/dashboard/DashboardPage";
 import { DataQualityPage } from "./features/data-quality/DataQualityPage";
 import { UploadPage } from "./features/datasets/UploadPage";
-import { AssistantPage, SettingsPage } from "./features/placeholders";
+import { AssistantPage } from "./features/assistant/AssistantPage";
+import { SettingsPage } from "./features/placeholders";
 
 export default function App() {
   return (

@@ -5,15 +5,17 @@ _Every number verified. Every insight explained._
 
 Vyapnexa AI (say "vyaap-NEX-uh") turns messy sales and inventory spreadsheets from small businesses into validated data, dashboards and AI answers. SQL and tested Python calculate every number. The AI only explains them.
 
-![Status](https://img.shields.io/badge/phase-3%20dashboards-0f3d3e) ![License](https://img.shields.io/badge/license-MIT-blue)
+![Status](https://img.shields.io/badge/phase-4%20ai%20assistant-0f3d3e) ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ![Dashboard on a laptop](docs/screenshots/dashboard.png)
 
+![AI assistant with Show your work](docs/screenshots/assistant.png)
+
 ![Data quality report on a laptop](docs/screenshots/data-quality.png)
 
-| Dashboard (phone) | Data quality (phone) |
-| --- | --- |
-| ![Dashboard on a phone](docs/screenshots/dashboard-mobile.png) | ![Data quality on a phone](docs/screenshots/data-quality-mobile.png) |
+| Dashboard (phone) | Data quality (phone) | Assistant (phone) |
+| --- | --- | --- |
+| ![Dashboard on a phone](docs/screenshots/dashboard-mobile.png) | ![Data quality on a phone](docs/screenshots/data-quality-mobile.png) | ![Assistant on a phone](docs/screenshots/assistant-mobile.png) |
 
 ## Architecture
 
@@ -116,14 +118,25 @@ GitHub Actions runs all of these on every push and pull request.
 - [x] **Phase 1, foundation:** PWA shell, FastAPI, PostgreSQL, health check, CI
 - [x] **Phase 2, data engineering:** CSV/Excel upload, bronze/silver/gold layers, data quality score
 - [x] **Phase 3, business intelligence:** KPIs, trends, dashboards, date filter, "Show your work", overlap-safe uploads
-- [ ] **Phase 4, AI assistant:** metric tools, "Show your work", pluggable LLM
+- [x] **Phase 4, AI assistant:** read-only metric tools, "Show your work", number check on every answer, pluggable LLM (demo model and Gemini)
 - [ ] **Phase 5, evaluation:** 50-question accuracy suite in CI
 - [ ] **Phase 6, deployment:** live demo with sample data
+
+## AI assistant
+
+The assistant can only call five read-only tools (`get_kpis`, `get_top_products`, `get_sales_by_category`, `get_sales_trend`, `get_data_coverage`) that reuse the dashboard's tested queries. It has no database access, no free-form SQL and no write tools.
+
+After the model answers, every number in the text is checked against the tool results, the question and the dates. Numbers that cannot be traced, including arithmetic the model did itself, are flagged in red. "Show your work" lists each tool call and what it returned.
+
+- **Demo mode (default):** `LLM_PROVIDER=fake` runs a scripted model that picks tools from keywords. It needs no key and is clearly labelled in the UI. It is not an AI model.
+- **Real model:** `LLM_PROVIDER=gemini` with `GEMINI_API_KEY` from Google AI Studio. Use sample or synthetic data only on free tiers, because free API terms may allow prompts to be used for training.
+- **Safety limits:** questions are capped at 500 characters, at most 4 model steps per question, and 20 questions per minute per client.
 
 ## Known limitations
 
 - **No login yet.** Everyone shares one demo workspace. Every query already filters by `organization_id`, so adding users later only changes how the workspace is chosen.
 - **Overlap is matched exactly.** A line is skipped as "already uploaded" only when order ID, date, product, quantity and price all match a line loaded earlier. A corrected export with a changed price is loaded as new.
+- **The assistant answers one question at a time.** It does not remember earlier questions, and the default demo model understands a fixed set of questions.
 - **Uploaded files live on local disk.** That is fine locally and in Docker (a volume is mounted), but free hosts wipe disk on restart.
 
 ## License

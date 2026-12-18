@@ -85,6 +85,22 @@ export type Evidence = {
   }[];
 };
 
+export type AssistantStep = {
+  tool: string;
+  args: Record<string, unknown>;
+  result: Record<string, unknown>;
+};
+
+export type AssistantAnswer = {
+  answer: string;
+  verified: boolean;
+  unverified_numbers: string[];
+  used_data: boolean;
+  live_model: boolean;
+  provider: string;
+  steps: AssistantStep[];
+};
+
 export type DateRange = { start?: string; end?: string };
 
 /** An error from the API, with a message that is safe to show to the user. */
@@ -136,6 +152,12 @@ function rangeParams(range: DateRange, extra: Record<string, string> = {}): stri
 }
 
 export const api = {
+  ask: (question: string) =>
+    request<AssistantAnswer>("/assistant/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question }),
+    }),
   overview: (range: DateRange) => request<Overview>(`/metrics/overview${rangeParams(range)}`),
   evidence: (metric: string, range: DateRange) =>
     request<Evidence>(`/metrics/evidence${rangeParams(range, { metric })}`),

@@ -27,6 +27,7 @@ SQL and tested Python calculate every number. The AI agent only calls tested met
 
 | GET | `/api/v1/metrics/overview` | KPIs with previous-period comparison, daily trend, top products, categories; `?start=&end=` (ISO dates, clamped to the data) |
 | GET | `/api/v1/metrics/evidence` | "Show your work" for `?metric=revenue\|orders\|units\|aov`: definition, formula, rows used, an independent recomputation from raw rows, and the largest source lines |
+| POST | `/api/v1/assistant/ask` | `{"question": "..."}` returns the answer, whether every number was verified, and the tool calls used ("Show your work") |
 
 Interactive docs: http://localhost:8000/docs when the backend is running.
 
@@ -65,3 +66,11 @@ Quality results live as columns on `ingestion_runs` (`quality_score`, `reason_co
 | Average order value | `SUM(line_total) / COUNT(DISTINCT order_id)` |
 
 The previous period is the same number of days ending the day before the selected start. It is shown only when that period has data. All queries live in `backend/app/metrics/queries.py` and are tested against hand-calculated numbers in `backend/tests/test_metrics.py`.
+
+## Assistant design
+
+- `app/assistant/tools.py` holds the five tools. Arguments are validated; problems are returned to the model as `{"error": ...}` instead of crashing.
+- `app/assistant/agent.py` runs a bounded loop (default 4 steps): model, tool calls, results back to the model, final text.
+- `app/assistant/verify.py` extracts every number from the answer and requires it to appear in the question, the tool arguments or the tool results (rounding to the decimals shown is allowed; dates, rank numbers and digits inside product names are allowed).
+- `app/assistant/gemini.py` and `fake_llm.py` implement the same small `LLM` protocol, so a provider is one file. Gemini content parts, including thought signatures and call ids, are replayed unchanged as the API requires.
+- The Gemini adapter is tested against mocked HTTP responses in the documented shape. It has not been run against the live API in CI.

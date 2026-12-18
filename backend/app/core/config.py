@@ -3,6 +3,7 @@
 from functools import lru_cache
 from typing import Literal
 
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -23,8 +24,12 @@ class Settings(BaseSettings):
     max_upload_mb: int = 5
     max_rows: int = 50_000
 
-    # Pluggable LLM provider (used from Phase 4 onwards).
-    llm_provider: Literal["none", "ollama", "gemini", "groq"] = "none"
+    # AI assistant. "fake" is a scripted demo model that needs no key; "gemini" is a real model.
+    llm_provider: Literal["fake", "gemini"] = "fake"
+    gemini_api_key: SecretStr | None = None
+    gemini_model: str = "gemini-3.8-flash"
+    assistant_max_steps: int = 4
+    assistant_requests_per_minute: int = 20
 
     @property
     def cors_origin_list(self) -> list[str]:
